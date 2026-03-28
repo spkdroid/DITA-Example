@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<!-- ============================================================
+     Culture of Canada — culture.dita
+     Demonstrates: concept, section, ul, ol, note (tip, important),
+     ph with props/audience conditions, term/@keyref, cite, q,
+     fig/image, bodydiv, conref (paragraph), and abbreviated-form.
+     ============================================================ -->
+<concept id="canada-culture">
+  <title>Culture of Canada</title>
+  <shortdesc>Canadian culture is a rich, evolving mosaic shaped by Indigenous
+    traditions, the French and British heritage, and waves of immigration from
+    every part of the world — a living expression of the nation's commitment to
+    <term keyref="glossentry_multiculturalism">multiculturalism</term>.</shortdesc>
+
+  <prolog>
+    <author type="creator">DITA Example Authors</author>
+    <critdates>
+      <created date="2026-01-01"/>
+      <revised modified="2026-03-28"/>
+    </critdates>
+    <metadata>
+      <audience type="user" experiencelevel="general"/>
+      <category>Culture</category>
+      <keywords>
+        <keyword>culture</keyword>
+        <keyword>arts</keyword>
+        <keyword>multiculturalism</keyword>
+        <keyword>languages</keyword>
+        <keyword>sport</keyword>
+        <keyword>Indigenous heritage</keyword>
+      </keywords>
+    </metadata>
+  </prolog>
+
+  <conbody>
+
+    <p>Canada's cultural identity defies easy summary. Prime Minister Pierre
+    Trudeau famously described it not as a melting pot but as a
+    <q>cultural mosaic</q> — a metaphor reflecting the idea that immigrant
+    communities enrich the national fabric while preserving their own identities.
+    This philosophy was formalized in the
+    <cite>Canadian Multiculturalism Act</cite> of 1988.</p>
+
+    <!-- ==================== Languages and Bilingualism ==================== -->
+    <section id="languages">
+      <title>Languages</title>
+      <note type="important" conref="conrefs.dita#conrefs/bilingual-note"/>
+      <p>Beyond the two official languages, Canada is home to hundreds of
+      <b>Indigenous languages</b> — approximately 70 distinct languages across
+      12 language families. The federal government has committed to revitalizing
+      Indigenous languages under the
+      <cite>Indigenous Languages Act</cite> (2019).</p>
+      <p>Large immigrant communities maintain
+      <ph audience="immigrant">their heritage languages alongside English or
+      French, accessing </ph>heritage language programs in many school boards.
+      The most spoken non-official languages in Canada include Punjabi, Mandarin,
+      Cantonese, Spanish, Arabic, Tagalog, and Italian.</p>
+      <note type="tip">
+        <abbreviated-form keyref="glossentry_bilingualism"/> is a defining
+        characteristic of federal government operations. All federal services,
+        legislation, and official communications are available in both
+        <b>English</b> and <b>French</b>.
+      </note>
+    </section>
+
+    <!-- ==================== Indigenous Culture ==================== -->
+    <section id="indigenous-culture">
+      <title>Indigenous Peoples and Culture</title>
+      <p>Canada recognizes three groups of Indigenous peoples under
+      s. 35 of the <cite>Constitution Act, 1982</cite>:</p>
+      <ol>
+        <li><b>First Nations</b> — Over 630 recognized communities across the
+        country, with diverse languages, governance systems, and traditions.</li>
+        <li><b>Métis</b> — A distinct people of mixed Indigenous and European
+        ancestry with their own culture, language (Michif), and history.</li>
+        <li><b>Inuit</b> — Indigenous people of the Arctic regions; Inuktitut
+        is one of the official languages of Nunavut.</li>
+      </ol>
+      <p>Indigenous art, architecture, storytelling, and governance traditions
+      continue to shape Canadian public life, from totem poles on the west coast
+      to Inuit throat singing in the north.</p>
+    </section>
+
+    <!-- ==================== Arts and Literature ==================== -->
+    <section id="arts-literature">
+      <title>Arts and Literature</title>
+      <p>Canada has produced internationally celebrated writers, artists,
+      and musicians. Notable individuals and contributions include:</p>
+      <ul>
+        <li><b>Literature:</b> Margaret Atwood (<cite>The Handmaid's Tale</cite>),
+        Alice Munro (Nobel Prize, 2013), Michael Ondaatje
+        (<cite>The English Patient</cite>),
+        <ph props="print"> and Tomson Highway (Indigenous playwright).</ph>
+        <ph platform="web">Tomson Highway (Indigenous playwright), and
+        Louise Erdrich (cross-border Indigenous–Canadian writing).</ph></li>
+        <li><b>Visual Arts:</b> The Group of Seven — a movement of landscape
+        painters in the early 20th century who created an iconic Canadian visual
+        aesthetic celebrating wilderness.</li>
+        <li><b>Film:</b> The National Film Board of Canada (NFB) has produced
+        award-winning documentaries and animations since 1939. Canadian directors
+        such as Atom Egoyan and Denis Villeneuve (<cite>Arrival</cite>,
+        <cite>Dune</cite>) have achieved global recognition.</li>
+        <li><b>Music:</b> Joni Mitchell, Neil Young, Leonard Cohen, Céline Dion,
+        Drake, The Weeknd, and Arcade Fire represent the breadth of Canadian
+        musical talent across genres.</li>
+      </ul>
+
+      <bodydiv id="nfb-note-block">
+        <p>The <b>Canada Council for the Arts</b> funds artistic creation and
+        dissemination across the country, supporting thousands of artists,
+        organizations, and arts education initiatives annually.</p>
+      </bodydiv>
+    </section>
+
+    <!-- ==================== Sport ==================== -->
+    <section id="sport">
+      <title>Sport and Recreation</title>
+      <p>Sport is central to Canadian identity. Ice hockey is widely regarded
+      as the <i>de facto</i> national winter sport and a major cultural touchstone.</p>
+      <ul>
+        <li><b>Ice Hockey:</b> The National Hockey League (NHL) was founded in
+        Montreal in 1917. Canada has won more Olympic gold medals in hockey than
+        any other nation.</li>
+        <li><b>Lacrosse:</b> Canada's <i>official</i> national summer sport, with
+        deep roots in Indigenous culture.</li>
+        <li audience="tourist"><b>Curling:</b> Invented in Scotland but deeply
+        embedded in Canadian tradition; Canada dominates international competition.
+        Many communities have curling rinks open to visitors.</li>
+        <li><b>Canadian Football:</b> The Canadian Football League (CFL) plays
+        a distinctive variant of gridiron football on a larger field with
+        three-down rules.</li>
+        <li><b>Basketball:</b> Invented in 1891 by Canadian Dr. James Naismith;
+        the Toronto Raptors became NBA champions in 2019.</li>
+      </ul>
+      <note type="tip" audience="tourist">NHL games, CFL games, and major
+      sporting events provide an excellent way to experience Canadian culture
+      first-hand. Tickets are available through team websites.</note>
+    </section>
+
+    <!-- ==================== Cuisine ==================== -->
+    <section id="cuisine">
+      <title>Canadian Cuisine</title>
+      <p>Canadian cuisine reflects the country's geographic diversity and
+      multicultural heritage. Regional specialties include:</p>
+      <dl>
+        <dlentry>
+          <dt>Poutine (Quebec)</dt>
+          <dd>French fries topped with cheese curds and brown gravy — now
+          ubiquitous across the country and internationally recognized as a
+          Canadian comfort food.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Butter Tarts (Ontario)</dt>
+          <dd>A sweet pastry tart with a butter-sugar-egg filling; considered
+          uniquely Canadian with origins in 19th-century Ontario.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Touton (Newfoundland)</dt>
+          <dd>Pan-fried bread dough, often served with molasses, a staple of
+          Newfoundland breakfast culture.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Bannock</dt>
+          <dd>A flatbread with origins in Indigenous and Métis cooking traditions;
+          made from simple ingredients and cooked over open fire or in a pan.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Nanaimo Bar (British Columbia)</dt>
+          <dd>A no-bake dessert bar with a chocolate-coconut-graham base, custard
+          middle, and chocolate ganache top, originating in Nanaimo, BC.</dd>
+        </dlentry>
+      </dl>
+    </section>
+
+    <!-- ==================== National Holidays ==================== -->
+    <section id="national-holidays">
+      <title>National Holidays and Celebrations</title>
+      <simpletable relcolwidth="1* 2*">
+        <sthead>
+          <stentry>Holiday</stentry>
+          <stentry>Description</stentry>
+        </sthead>
+        <strow>
+          <stentry>Canada Day (July 1)</stentry>
+          <stentry>Celebrates Confederation in 1867; fireworks, parades,
+          and public celebrations nationwide</stentry>
+        </strow>
+        <strow>
+          <stentry>Remembrance Day (November 11)</stentry>
+          <stentry>Commemorates Canadians who died in military service;
+          national moment of silence at 11:00 a.m.</stentry>
+        </strow>
+        <strow>
+          <stentry>Victoria Day (Monday before May 25)</stentry>
+          <stentry>Celebrates the monarch's birthday; informal start of summer
+          with fireworks</stentry>
+        </strow>
+        <strow>
+          <stentry>National Indigenous Peoples Day (June 21)</stentry>
+          <stentry>Celebrates the heritage, culture, and contributions of
+          Indigenous peoples of Canada</stentry>
+        </strow>
+        <strow>
+          <stentry>Thanksgiving (second Monday of October)</stentry>
+          <stentry>Harvest celebration; predates the American holiday by
+          several decades</stentry>
+        </strow>
+      </simpletable>
+    </section>
+
+  </conbody>
+
+</concept>

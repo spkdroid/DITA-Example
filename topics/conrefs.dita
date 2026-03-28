@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<!-- ============================================================
+     Content Reference Warehouse — conrefs.dita
+     This file is included in the map with processing-role="resource-only".
+     It is never rendered as a standalone topic; its elements are
+     pulled by conref and conkeyref attributes in other topics.
+     ============================================================ -->
+<topic id="conrefs">
+  <title>Content Reference Warehouse</title>
+  <body>
+
+    <!-- ==================== Reusable Notes ==================== -->
+    <note type="warning" id="travel-warning">
+      Always check the latest travel advisories issued by your home country's
+      government before travelling to any international destination, including Canada.
+    </note>
+
+    <note type="tip" id="citizenship-tip">
+      Keep certified copies of all documents submitted with your citizenship
+      application in a secure location throughout the process.
+    </note>
+
+    <note type="important" id="bilingual-note">
+      Canada has two official languages: <b>English</b> and <b>French</b>.
+      All federal government services and communications are provided in both languages
+      under the <i>Official Languages Act</i>.
+    </note>
+
+    <note type="caution" id="climate-caution">
+      Canada's climate varies dramatically by region. Travellers should research
+      seasonal weather conditions specific to their destination before packing.
+    </note>
+
+    <note type="remember" id="documents-remember">
+      Ensure that all personal identification documents are valid for the entire
+      duration of your stay or application process.
+    </note>
+
+    <!-- ==================== Reusable Paragraphs ==================== -->
+    <p id="canada-intro">
+      Canada is the second-largest country in the world by total area, spanning
+      approximately 9.98 million square kilometres. It shares its southern and
+      northwestern borders with the United States of America.
+    </p>
+
+    <p id="currency-info">
+      The official currency of Canada is the Canadian Dollar (CAD), commonly
+      symbolized as <q>$</q> or <q>CA$</q> to distinguish it from other
+      dollar-denominated currencies.
+    </p>
+
+    <p id="healthcare-info">
+      Canada provides universal, publicly funded healthcare to all Canadian citizens
+      and permanent residents through a system administered by individual provinces
+      and territories under the framework of the <cite>Canada Health Act</cite>.
+    </p>
+
+    <!-- ==================== Reusable Steps (for tasks) ==================== -->
+    <steps id="general-form-steps">
+      <step id="step-gather-docs">
+        <cmd>Gather all required identification and supporting documents.</cmd>
+        <info>Ensure that all documents are current, valid, and not expired.</info>
+      </step>
+      <step id="step-complete-form">
+        <cmd>Complete the required application form accurately and completely.</cmd>
+        <substeps>
+          <substep>
+            <cmd>Fill in all personal information fields.</cmd>
+          </substep>
+          <substep>
+            <cmd>Review all answers carefully before submitting.</cmd>
+          </substep>
+        </substeps>
+      </step>
+      <step id="step-pay-fee">
+        <cmd>Pay the applicable processing fee.</cmd>
+        <info>Fees can be paid online via the official government portal.</info>
+        <stepresult>A payment confirmation number is generated upon successful payment.</stepresult>
+      </step>
+    </steps>
+
+    <!-- ==================== Reusable Phrase Elements ==================== -->
+    <p id="contact-ircc">
+      For assistance, contact <ph id="ircc-contact">Immigration, Refugees and
+      Citizenship Canada (IRCC)</ph> through their official website or
+      client support line.
+    </p>
+
+  </body>
+</topic>

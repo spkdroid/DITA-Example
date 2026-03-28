@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE glossentry PUBLIC "-//OASIS//DTD DITA Glossary Entry//EN" "glossentry.dtd">
+<!-- ============================================================
+     Glossary Entry: Bilingualism
+     Demonstrates: glossentry, glossterm, glossdef, glossBody,
+     glossPartOfSpeech, glossUsage, glossScopeNote, glossAlt,
+     glossAbbreviation, glossSynonym.
+     ============================================================ -->
+<glossentry id="glossentry_bilingualism">
+  <glossterm>Bilingualism</glossterm>
+  <glossdef>The official policy and practice in Canada of recognizing and
+    supporting both English and French as equal languages of the federal
+    government, the courts, and Parliament, as established by the
+    <cite>Official Languages Act</cite> (1969, revised 1988).</glossdef>
+
+  <glossBody>
+    <glossPartOfSpeech value="noun"/>
+    <glossUsage>Refers specifically to <b>official bilingualism</b> — the
+    institutional use of both languages by the federal government and in
+    federally regulated sectors. It does not imply that all individual
+    Canadians must speak both languages.</glossUsage>
+    <glossScopeNote>New Brunswick is Canada's only officially bilingual province
+    under the <cite>Official Languages of New Brunswick Act</cite>. Other provinces
+    may provide services in French voluntarily or under their own legislation
+    (e.g., Ontario's <cite>French Language Services Act</cite>).</glossScopeNote>
+    <glossAlt>
+      <glossAbbreviation>Official Bilingualism</glossAbbreviation>
+      <glossSynonym>Canadian official languages policy</glossSynonym>
+    </glossAlt>
+  </glossBody>
+
+</glossentry>

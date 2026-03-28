@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE troubleshooting PUBLIC "-//OASIS//DTD DITA Troubleshooting//EN" "troubleshooting.dtd">
+<!-- ============================================================
+     Travel Troubleshooting — travel_troubleshooting.dita
+     Demonstrates: troubleshooting topic type (DITA 1.3),
+     troubleSolution (condition, cause, remedy, responsibleParty),
+     note (warning via conref), audience conditions, xref,
+     b, tt, userinput, systemoutput, and ph/@platform.
+     ============================================================ -->
+<troubleshooting id="canada-travel-troubleshooting">
+  <title>Troubleshooting Common Canada Travel Issues</title>
+  <shortdesc>Solutions to common problems encountered when travelling to,
+    entering, or staying in Canada.</shortdesc>
+
+  <prolog>
+    <author type="creator">DITA Example Authors</author>
+    <critdates>
+      <created date="2026-01-01"/>
+      <revised modified="2026-03-28"/>
+    </critdates>
+    <metadata>
+      <audience type="user" experiencelevel="general" job="troubleshooting"/>
+      <category>Travel</category>
+      <keywords>
+        <keyword>travel</keyword>
+        <keyword>troubleshooting</keyword>
+        <keyword>border</keyword>
+        <keyword>visa</keyword>
+        <keyword>eTA</keyword>
+        <keyword>CBSA</keyword>
+      </keywords>
+    </metadata>
+  </prolog>
+
+  <troublebody>
+
+    <note type="warning" conref="conrefs.dita#conrefs/travel-warning"/>
+
+    <!-- ================================================================
+         Issue 1: eTA not approved
+         ================================================================ -->
+    <troubleSolution>
+      <condition id="condition-eta-denied">
+        <title>Electronic Travel Authorization (eTA) Application Denied or
+        Not Approved</title>
+        <p>You applied for an <b>Electronic Travel Authorization (eTA)</b> to
+        fly to Canada but received a denial notification or your application
+        is still pending after 72 hours.</p>
+      </condition>
+      <cause id="cause-eta-denied">
+        <title>Cause</title>
+        <p>Common causes of eTA denials or delays include:</p>
+        <ul>
+          <li>A previous immigration violation, removal order, or overstay
+          in Canada or another country</li>
+          <li>A criminal record (including charges that were stayed or
+          withdrawn)</li>
+          <li>Information mismatch between your eTA application and your
+          passport details</li>
+          <li>The system flagging your application for additional review
+          (not always indicative of a problem)</li>
+        </ul>
+      </cause>
+      <remedy id="remedy-eta-denied">
+        <responsibleParty>Traveller / Immigration Consultant</responsibleParty>
+        <steps>
+          <step>
+            <cmd>Check the status of your eTA application at the IRCC
+            online portal using your
+            <userinput>application reference number</userinput>.</cmd>
+            <stepresult>Status displays as
+            <systemoutput>Approved</systemoutput>,
+            <systemoutput>Pending</systemoutput>, or
+            <systemoutput>Not Approved</systemoutput>.</stepresult>
+          </step>
+          <step>
+            <cmd>If denied, review the letter for the specific reason and
+            determine whether the issue can be resolved.</cmd>
+          </step>
+          <step>
+            <cmd>If the denial is based on a criminal record, consult an
+            authorized immigration representative about applying for
+            <b>Criminal Rehabilitation</b> or a
+            <b>Temporary Resident Permit (TRP)</b> before travelling.</cmd>
+          </step>
+          <step>
+            <cmd>If the denial seems erroneous (e.g., name/date mismatch),
+            submit a new eTA application with corrected information.</cmd>
+            <note type="warning">Do not attempt to travel to Canada without a
+            valid eTA or visa. Airlines are required to confirm authorization
+            before boarding.</note>
+          </step>
+        </steps>
+      </remedy>
+    </troubleSolution>
+
+    <!-- ================================================================
+         Issue 2: Denied entry at the border
+         ================================================================ -->
+    <troubleSolution>
+      <condition id="condition-border-denied">
+        <title>Denied Entry at a Canadian Port of Entry</title>
+        <p>A Canada Border Services Agency (CBSA) officer has determined you
+        are inadmissible to Canada and you have been refused entry.</p>
+      </condition>
+      <cause id="cause-border-denied">
+        <title>Cause</title>
+        <p>Inadmissibility can be declared on several grounds:</p>
+        <ul>
+          <li><b>Security grounds</b> (terrorism, espionage, organized crime)</li>
+          <li><b>Criminal inadmissibility</b> (convictions in Canada or
+          abroad equivalent to serious Canadian offences)</li>
+          <li><b>Health grounds</b> (certain communicable disease conditions)</li>
+          <li><b>Financial grounds</b> (inability to support yourself during
+          your visit)</li>
+          <li><b>Misrepresentation</b> (false statements on past applications)</li>
+        </ul>
+      </cause>
+      <remedy id="remedy-border-denied">
+        <responsibleParty>Traveller / Immigration Lawyer</responsibleParty>
+        <steps>
+          <step>
+            <cmd>Request a written explanation of the inadmissibility finding
+            from the CBSA officer.</cmd>
+          </step>
+          <step>
+            <cmd>Do not argue with CBSA officers at the port of entry; the
+            decision is within their authority and arguing will not
+            change the outcome.</cmd>
+          </step>
+          <step>
+            <cmd>Contact a licensed Canadian immigration lawyer or consultant
+            to assess your options, which may include:</cmd>
+            <choices>
+              <choice>Applying for a
+              <b>Temporary Resident Permit (TRP)</b> for time-sensitive
+              entry despite inadmissibility</choice>
+              <choice>Applying for
+              <b>Criminal Rehabilitation</b> if inadmissibility is based
+              on a past criminal conviction</choice>
+              <choice>Filing for a
+              <b>Judicial Review</b> at the Federal Court if you believe
+              the decision was made in error</choice>
+            </choices>
+          </step>
+        </steps>
+      </remedy>
+    </troubleSolution>
+
+    <!-- ================================================================
+         Issue 3: Lost or stolen passport while in Canada
+         ================================================================ -->
+    <troubleSolution>
+      <condition id="condition-lost-passport">
+        <title>Lost or Stolen Passport While in Canada</title>
+        <p>Your passport has been lost or stolen while you are in Canada,
+        affecting your ability to return home or prove your identity.</p>
+      </condition>
+      <cause id="cause-lost-passport">
+        <title>Cause</title>
+        <p>Passports can be lost through theft, left in accommodation, or
+        misplaced during transit between cities. This situation does not
+        constitute an immigration violation but must be resolved promptly.</p>
+      </cause>
+      <remedy id="remedy-lost-passport">
+        <responsibleParty>Traveller / Home Country Embassy</responsibleParty>
+        <steps>
+          <step>
+            <cmd>File a police report immediately with the local police
+            service in the city where the passport was lost or stolen.</cmd>
+            <info>You will receive a
+            <systemoutput>police report reference number</systemoutput>
+            needed for your emergency travel document application.</info>
+          </step>
+          <step>
+            <cmd>Contact your <b>home country's embassy or consulate</b>
+            in Canada to report the loss and apply for an emergency
+            travel document or replacement passport.</cmd>
+            <info audience="tourist">A list of foreign embassies in Canada
+            is available on the Government of Canada website at
+            <tt>canada.ca/en/immigration-refugees-citizenship/services/
+canadians/dual-citizenship.html</tt>.</info>
+          </step>
+          <step>
+            <cmd>Notify <b>IRCC or CBSA</b> if your immigration stamps or
+            documents were inside the passport and you are a temporary
+            resident.</cmd>
+          </step>
+          <step>
+            <cmd>Obtain a replacement document from your embassy and verify
+            that your Canadian immigration status is properly recorded
+            before departing Canada.</cmd>
+          </step>
+        </steps>
+      </remedy>
+    </troubleSolution>
+
+    <!-- ================================================================
+         Issue 4: Medical emergency during visit
+         ================================================================ -->
+    <troubleSolution>
+      <condition id="condition-medical">
+        <title>Medical Emergency While Visiting Canada</title>
+        <p>You are a foreign visitor and require emergency medical treatment
+        in Canada. You are concerned about costs and coverage.</p>
+      </condition>
+      <cause id="cause-medical">
+        <title>Cause</title>
+        <p>Canada's universal healthcare system covers only Canadian citizens
+        and permanent residents. Visitors and temporary residents from other
+        countries are not covered by provincial health insurance and will be
+        billed for medical services at full cost.</p>
+        <p conref="conrefs.dita#conrefs/healthcare-info"/>
+      </cause>
+      <remedy id="remedy-medical">
+        <responsibleParty>Traveller / Travel Insurance Provider</responsibleParty>
+        <steps>
+          <step>
+            <cmd>Call <b>911</b> immediately for life-threatening emergencies.
+            Emergency care will always be provided regardless of insurance
+            or ability to pay.</cmd>
+          </step>
+          <step>
+            <cmd>Contact your <b>travel insurance provider</b> as soon as
+            possible to notify them of the emergency and obtain a
+            pre-authorization reference number.</cmd>
+            <note type="tip" platform="web">Store your travel insurance
+            policy number and emergency contact number in your phone before
+            departing for Canada.</note>
+          </step>
+          <step>
+            <cmd>Request itemized invoices from the hospital or clinic for
+            all services rendered, for submission to your insurer.</cmd>
+          </step>
+          <step>
+            <cmd>If you require extended hospitalization affecting your
+            return date, contact <xref keyref="ircc-website">IRCC</xref>
+            to request an extension of your authorized stay if necessary.
+            </cmd>
+          </step>
+        </steps>
+        <note type="warning">Visitors to Canada are strongly advised to
+        purchase comprehensive travel health insurance before arrival. Hospital
+        stays in Canada can cost over
+        <b>CAD $5,000 per day</b> without coverage.</note>
+      </remedy>
+    </troubleSolution>
+
+    <!-- ================================================================
+         Issue 5: ArriveCAN or CBSA NEXUS app issues (web platform only)
+         ================================================================ -->
+    <troubleSolution>
+      <condition id="condition-app-issue" platform="web">
+        <title>CBSA Mobile App or Digital Declaration Issues</title>
+        <p>You are unable to complete the <b>CBSA NEXUS</b> or digital border
+        pre-clearance declaration on your mobile device before landing.</p>
+      </condition>
+      <cause id="cause-app-issue" platform="web">
+        <title>Cause</title>
+        <p>Common technical causes include outdated app version, poor connectivity
+        during the flight, or browser compatibility issues.</p>
+      </cause>
+      <remedy id="remedy-app-issue" platform="web">
+        <responsibleParty>Traveller</responsibleParty>
+        <steps>
+          <step>
+            <cmd>Ensure you have the latest version of the
+            <tt>CBSA NEXUS</tt> application installed on your device
+            before your flight.</cmd>
+          </step>
+          <step>
+            <cmd>Complete the digital declaration while connected to
+            in-flight Wi-Fi if available, or immediately upon landing
+            before reaching customs.</cmd>
+          </step>
+          <step>
+            <cmd>If the app is unavailable, request a <b>paper customs
+            declaration card</b> from the flight crew or at the
+            arrivals hall kiosk.</cmd>
+            <info>Paper cards are always accepted as a backup by CBSA
+            officers.</info>
+          </step>
+        </steps>
+      </remedy>
+    </troubleSolution>
+
+  </troublebody>
+
+  <related-links>
+    <link keyref="canada-gov-website"/>
+    <link keyref="ircc-website"/>
+    <link href="apply_citizenship.dita">
+      <linktext>Applying for Canadian Citizenship</linktext>
+    </link>
+  </related-links>
+
+</troubleshooting>

@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<!-- ============================================================
+     Applying for Canadian Citizenship — apply_citizenship.dita
+     Demonstrates: task topic type, prereq, context, steps,
+     substeps, choices, choicetable (chrow/choption/chdesc),
+     info, stepxmp, stepresult, result, postreq, tasktroubleshoot,
+     note (tip/warning via conref), xref, keyref in links,
+     varname, userinput, systemoutput, filepath, cmdname,
+     and audience conditions.
+     ============================================================ -->
+<task id="apply-canadian-citizenship">
+  <title>Applying for Canadian Citizenship</title>
+  <shortdesc>This task guides eligible permanent residents through the process of
+    applying for Canadian citizenship under the
+    <cite>Citizenship Act</cite>.</shortdesc>
+
+  <prolog>
+    <author type="creator">DITA Example Authors</author>
+    <critdates>
+      <created date="2026-01-01"/>
+      <revised modified="2026-03-28"/>
+    </critdates>
+    <metadata>
+      <audience type="user" experiencelevel="general" job="administering"/>
+      <category>Citizenship</category>
+      <keywords>
+        <keyword>citizenship</keyword>
+        <keyword>application</keyword>
+        <keyword>permanent resident</keyword>
+        <keyword>IRCC</keyword>
+        <keyword>naturalization</keyword>
+      </keywords>
+    </metadata>
+  </prolog>
+
+  <taskbody>
+
+    <!-- prereq — conditions that must be met before starting the task -->
+    <prereq id="citizenship-prereq">
+      <p>Before applying for Canadian citizenship, confirm that you meet
+      <b>all</b> of the following eligibility requirements:</p>
+      <ul>
+        <li>You are a <b>permanent resident</b> of Canada.</li>
+        <li>You have been physically present in Canada for at least
+        <b>1,095 days (3 of the last 5 years)</b> before the date of
+        your application.</li>
+        <li>You have <b>filed income taxes</b> for 3 years within the 5-year
+        period (if required under the <cite>Income Tax Act</cite>).</li>
+        <li>You are <b>18 years of age or older</b> (or applying as a minor
+        under a parent).</li>
+        <li>You have adequate knowledge of <b>English or French</b> (if aged
+        18–54 at time of application).</li>
+        <li>You have passed the <b>citizenship test</b> demonstrating knowledge
+        of Canada's rights, responsibilities, history, and government (if
+        aged 18–54).</li>
+        <li>You are <b>not prohibited</b> from obtaining citizenship (no
+        outstanding removal orders, criminal charges, or security
+        concerns).</li>
+      </ul>
+      <note type="warning">Providing false or misleading information in a
+      citizenship application is a criminal offence under the
+      <cite>Citizenship Act</cite> and may result in application denial,
+      revocation of citizenship, or prosecution.</note>
+    </prereq>
+
+    <!-- context — background information that helps the user understand the task -->
+    <context id="citizenship-context">
+      <p>Canadian citizenship grants the right to vote in federal and provincial
+      elections, obtain a Canadian passport, and fully participate in civic life.
+      Applications are processed by
+      <ph conkeyref="conrefs/ircc-contact"/> (IRCC).</p>
+      <p>Processing times vary; check the current estimate on the
+      <xref keyref="ircc-website">IRCC website</xref> before applying.
+      As of early 2026, processing time is approximately
+      <b>12 months</b> for most applicants.</p>
+      <note type="tip" audience="immigrant">Keep a <b>physical presence
+      calculator</b> record throughout your time as a permanent resident — this
+      is the most common reason applications are delayed or refused.</note>
+    </context>
+
+    <!-- steps — the sequential procedural instructions -->
+    <steps>
+
+      <!-- Step 1: Gather documents -->
+      <step id="step-gather">
+        <cmd>Gather all required identity and residency documents.</cmd>
+        <info>
+          <p>You will need the following documents:</p>
+          <ul>
+            <li>Valid permanent resident card or PR travel document</li>
+            <li>Passport(s) covering the entire 5-year period</li>
+            <li>Proof of physical presence (travel history, entry/exit records)</li>
+            <li>Tax filing confirmation (Notice of Assessment or proof of
+            exemption)</li>
+            <li>Two passport-quality photos</li>
+            <li audience="immigrant">Any previous citizenship certificates
+            or renunciation documents (if applicable)</li>
+          </ul>
+        </info>
+        <stepresult>All documents are assembled and ready for review.</stepresult>
+      </step>
+
+      <!-- Step 2: Calculate physical presence -->
+      <step id="step-calculate-presence">
+        <cmd>Calculate your physical presence using the IRCC Physical Presence
+        Calculator tool.</cmd>
+        <substeps>
+          <substep>
+            <cmd>Visit the <xref keyref="ircc-website">IRCC website</xref> and
+            navigate to the Physical Presence Calculator.</cmd>
+          </substep>
+          <substep>
+            <cmd>Enter each departure and return date from Canada during the
+            relevant 5-year period.</cmd>
+            <info>Include all trips, including day trips to the United States.</info>
+          </substep>
+          <substep>
+            <cmd>Verify that the total days inside Canada meets or exceeds
+            <varname>1095</varname> days.</cmd>
+          </substep>
+        </substeps>
+        <stepxmp>
+          <p>Example output from the Physical Presence Calculator:</p>
+          <systemoutput xml:space="preserve">Days present in Canada: 1,247
+Minimum required:       1,095
+Status: ELIGIBLE — You meet the physical presence requirement.</systemoutput>
+        </stepxmp>
+        <stepresult>You have confirmed your physical presence eligibility.</stepresult>
+      </step>
+
+      <!-- Step 3: Complete the application form -->
+      <step id="step-complete-form">
+        <cmd>Complete application form <userinput>CIT 0002</userinput>
+        (Application for Canadian Citizenship — Adults) accurately and
+        completely.</cmd>
+        <info>
+          <p>Form <tt>CIT 0002</tt> is available as a PDF from the IRCC website.
+          Complete the form electronically before printing.</p>
+          <note type="remember" conref="conrefs.dita#conrefs/documents-remember"/>
+        </info>
+        <choices>
+          <choice>Complete the form online using the
+          <cmdname>My IRCC Account</cmdname> digital application portal
+          (recommended — faster processing).</choice>
+          <choice>Download, complete, and mail a paper application to the
+          address listed on the form instructions.</choice>
+        </choices>
+      </step>
+
+      <!-- Step 4: Pay the application fee -->
+      <step id="step-pay-fee">
+        <cmd>Pay the required application processing fee.</cmd>
+        <choicetable relcolwidth="1* 2*" id="fee-choicetable">
+          <chhead>
+            <choptionhd>Applicant Type</choptionhd>
+            <chdeschd>Fee Amount (CAD)</chdeschd>
+          </chhead>
+          <chrow>
+            <choption>Adult (18 years or older)</choption>
+            <chdesc>$630 (includes Right of Citizenship fee of $100)</chdesc>
+          </chrow>
+          <chrow>
+            <choption>Minor (under 18) — standalone application</choption>
+            <chdesc>$100 (Right of Citizenship fee only)</chdesc>
+          </chrow>
+          <chrow>
+            <choption>Stateless person born to a Canadian parent</choption>
+            <chdesc>$100 (Right of Citizenship fee only)</chdesc>
+          </chrow>
+        </choicetable>
+        <info>Payment is accepted online via credit card, debit card, or
+        Interac. Save the payment receipt with your application reference
+        number.</info>
+        <stepresult>A payment confirmation number is generated.
+        Record this number as <varname>PAYMENT-CONFIRMATION-NUMBER</varname>
+        for your records.</stepresult>
+      </step>
+
+      <!-- Step 5: Submit application -->
+      <step id="step-submit">
+        <cmd>Submit your completed application, supporting documents, photos,
+        and payment confirmation.</cmd>
+        <info>
+          <p>If applying online via <cmdname>My IRCC Account</cmdname>:</p>
+          <ol>
+            <li>Log in at
+            <filepath>https://www.canada.ca/en/immigration-refugees-citizenship/
+services/my-account.html</filepath></li>
+            <li>Select <userinput>Apply for citizenship</userinput>.</li>
+            <li>Upload scanned copies of all supporting documents.</li>
+            <li>Confirm submission and save the
+            <varname>APPLICATION-NUMBER</varname> displayed.</li>
+          </ol>
+        </info>
+        <note type="tip" conref="conrefs.dita#conrefs/citizenship-tip"/>
+      </step>
+
+      <!-- Step 6: Biometrics (if required) -->
+      <step id="step-biometrics">
+        <cmd>Provide biometrics (fingerprints and photo) if requested by IRCC.</cmd>
+        <info>Not all applicants are required to provide biometrics for a
+        citizenship application, particularly if biometrics were recently
+        collected during a prior immigration process. IRCC will notify you
+        if biometrics are required.</info>
+      </step>
+
+      <!-- Step 7: Citizenship test -->
+      <step id="step-test">
+        <cmd>Complete the citizenship knowledge test
+        (applicants aged 18–54 only).</cmd>
+        <info>
+          <p>The test covers:</p>
+          <ul>
+            <li>Rights and responsibilities of citizenship</li>
+            <li>Canada's history and geography</li>
+            <li>Canada's government and democratic institutions</li>
+          </ul>
+          <p>Study using the official guide
+          <cite>Discover Canada: The Rights and Responsibilities of
+          Citizenship</cite>, available free online from IRCC.</p>
+        </info>
+        <stepxmp>
+          <p>Sample test question:</p>
+          <p><i>What is the name of Canada's national parliament?</i></p>
+          <p>Correct answer: <systemoutput>The Parliament of Canada</systemoutput></p>
+        </stepxmp>
+        <stepresult>You receive a pass notice (60% or higher) or a referral
+        for an in-person interview if additional assessment is needed.</stepresult>
+      </step>
+
+      <!-- Step 8: Citizenship ceremony -->
+      <step id="step-ceremony">
+        <cmd>Attend the citizenship ceremony and take the
+        <b>Oath of Citizenship</b>.</cmd>
+        <info>
+          <p>The Oath of Citizenship is the final and most significant step.
+          By taking the Oath, you formally become a Canadian citizen. Ceremonies
+          may be held in person or virtually.</p>
+          <p>The Oath reads:</p>
+          <lq>I swear (or affirm) that I will be faithful and bear true
+          allegiance to His Majesty King Charles the Third, King of Canada,
+          His Heirs and Successors, and that I will faithfully observe the laws
+          of Canada, including the Constitution, which recognizes and affirms the
+          Aboriginal and treaty rights of First Nations, Métis and Inuit peoples,
+          and fulfil my duties as a Canadian citizen.</lq>
+        </info>
+        <stepresult>You receive your <b>Certificate of Canadian Citizenship</b>
+        at the ceremony.</stepresult>
+      </step>
+
+    </steps>
+
+    <!-- result — what the user achieves on successful task completion -->
+    <result id="citizenship-result">
+      <p>Upon taking the Oath, you are a Canadian citizen. You may now:</p>
+      <ul>
+        <li>Apply for a Canadian passport (form <tt>PPTC 153</tt>)</li>
+        <li>Vote in federal, provincial, and municipal elections</li>
+        <li>Hold a Canadian passport and travel with ease to over 180 countries
+        visa-free</li>
+        <li>Access all rights guaranteed under the
+        <cite>Canadian Charter of Rights and Freedoms</cite></li>
+      </ul>
+    </result>
+
+    <!-- tasktroubleshoot — in-task troubleshooting guidance -->
+    <tasktroubleshoot id="application-issues">
+      <p>If you encounter problems during the application process:</p>
+      <ul>
+        <li><b>Physical presence shortfall:</b> You cannot apply until you have
+        accumulated 1,095 eligible days. Continue tracking your presence and
+        reapply when eligible.</li>
+        <li><b>Application returned:</b> IRCC returns incomplete applications.
+        Review the return letter carefully, correct deficiencies, and
+        resubmit.</li>
+        <li><b>Test failure:</b> You may retake the test after receiving
+        further guidance from IRCC. A second failure results in an
+        in-person interview with a citizenship officer.</li>
+        <li><b>Ceremony postponement:</b> Ceremonies may be postponed due to
+        scheduling. You will be rescheduled automatically.</li>
+      </ul>
+    </tasktroubleshoot>
+
+    <!-- postreq — follow-up actions after successful task completion -->
+    <postreq id="citizenship-postreq">
+      <p>After becoming a Canadian citizen, consider the following follow-up
+      steps:</p>
+      <ol>
+        <li>Apply for a <b>Canadian passport</b> using form
+        <userinput>PPTC 153</userinput> from Passport Canada.</li>
+        <li>Register on the <b>National Register of Electors</b> to ensure
+        you are on the voter list.</li>
+        <li>Update your <b>Social Insurance Number (SIN)</b> records with
+        Service Canada if your immigration status has changed.</li>
+        <li audience="immigrant">Notify your home country's embassy if
+        dual citizenship may affect your status there.</li>
+      </ol>
+    </postreq>
+
+  </taskbody>
+
+  <related-links>
+    <link keyref="ircc-website">
+      <linktext>IRCC — Official Citizenship Application Portal</linktext>
+    </link>
+    <link href="government.dita">
+      <linktext>Government of Canada — Federal System</linktext>
+    </link>
+    <link href="provinces.dita">
+      <linktext>Provinces and Territories of Canada</linktext>
+    </link>
+  </related-links>
+
+</task>

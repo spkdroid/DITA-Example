@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<!-- ============================================================
+     History of Canada — history.dita
+     Demonstrates: concept, prolog/indexterm (nested), ol (ordered
+     list), CALS table (table/tgroup/colspec/thead/tbody/row/entry),
+     note (danger, remember), section, cite, b, i, ph/@rev,
+     abbreviated-form, and outputclass for styling hints.
+     ============================================================ -->
+<concept id="canada-history">
+  <title>History of Canada</title>
+  <shortdesc>Canada's history spans thousands of years of Indigenous civilization,
+    centuries of European exploration, colonial governance, and the slow emergence
+    of an independent, multicultural nation.</shortdesc>
+
+  <prolog>
+    <author type="creator">DITA Example Authors</author>
+    <critdates>
+      <created date="2026-01-01"/>
+      <revised modified="2026-03-28"/>
+    </critdates>
+    <metadata>
+      <audience type="user" experiencelevel="general"/>
+      <category>History</category>
+      <keywords>
+        <keyword>history</keyword>
+        <keyword>Indigenous peoples</keyword>
+        <keyword>Confederation</keyword>
+        <keyword>colonialism</keyword>
+        <keyword>timeline</keyword>
+      </keywords>
+    </metadata>
+    <!-- Nested indexterm entries for hierarchical back-of-book index -->
+    <data name="index-entries">
+      <data name="entry-1" value="Canada, history of"/>
+      <data name="entry-2" value="Confederation, 1867"/>
+      <data name="entry-3" value="Indigenous peoples, Canada"/>
+    </data>
+  </prolog>
+
+  <conbody>
+
+    <p>The story of Canada begins with the arrival of the first peoples across the
+    Bering Land Bridge approximately <b>15,000 years ago</b>. Hundreds of distinct
+    Indigenous nations developed rich civilizations across the continent long before
+    European contact.</p>
+
+    <!-- ==================== Key Periods ==================== -->
+    <section id="indigenous-era">
+      <title>Indigenous Peoples and Early Civilizations</title>
+      <p>Before European arrival, the land now called Canada was home to diverse
+      Indigenous nations including the <b>Haudenosaunee</b> (Iroquois Confederacy),
+      <b>Anishinaabe</b>, <b>Cree</b>, <b>Blackfoot</b>, <b>Coast Salish</b>,
+      and <b>Inuit</b> peoples, among hundreds of others. These nations had complex
+      governance systems, trade networks, oral traditions, and spiritual practices.</p>
+      <note type="remember">The history and contributions of Indigenous peoples
+      are foundational to Canada's identity. The <cite>Truth and Reconciliation
+      Commission of Canada</cite> (2015) documented the lasting harms of colonialism
+      and issued 94 Calls to Action.</note>
+    </section>
+
+    <section id="european-contact">
+      <title>European Exploration and Colonization</title>
+      <p>European contact began in earnest with
+      <b>John Cabot's</b> voyage of <ph outputclass="year">1497</ph>, followed by
+      <b>Jacques Cartier's</b> expeditions in the 1530s, which claimed the
+      St. Lawrence region for France. Key phases of colonization include:</p>
+      <ol>
+        <li><b>New France (1534–1763):</b> French settlers established
+        <i>la Nouvelle-France</i>, centred on the St. Lawrence valley.
+        Agriculture, the fur trade, and Catholic missions shaped the colony.</li>
+        <li><b>British North America (1763–1867):</b> France ceded most of its
+        North American territory to Britain following the Seven Years' War. The
+        <cite>Royal Proclamation of 1763</cite> recognized Indigenous land rights
+        and established colonial governance.</li>
+        <li><b>War of 1812 (1812–1815):</b> American forces invaded British North
+        America; the successful defence helped forge a distinct Canadian identity
+        separate from the United States.</li>
+        <li><b>Confederation (1867):</b> The
+        <abbreviated-form keyref="glossentry_confederation"/> united the Province
+        of Canada, Nova Scotia, and New Brunswick into the
+        <cite>Dominion of Canada</cite> under the
+        <cite>Constitution Act, 1867</cite>.</li>
+      </ol>
+    </section>
+
+    <!-- ==================== Historical Timeline (CALS Table) ==================== -->
+    <section id="history-timeline">
+      <title>Historical Timeline</title>
+      <p>The following table summarizes key milestones in Canadian history:</p>
+
+      <!-- CALS table — tgroup, colspec, thead, tbody, row, entry -->
+      <table id="table-history-timeline" outputclass="timeline-table">
+        <title>Key Milestones in Canadian History</title>
+        <tgroup cols="3">
+          <colspec colname="col-year"  colwidth="1*"  colnum="1"/>
+          <colspec colname="col-event" colwidth="3*"  colnum="2"/>
+          <colspec colname="col-sig"   colwidth="2*"  colnum="3"/>
+          <thead>
+            <row>
+              <entry colname="col-year"><b>Year</b></entry>
+              <entry colname="col-event"><b>Event</b></entry>
+              <entry colname="col-sig"><b>Significance</b></entry>
+            </row>
+          </thead>
+          <tbody>
+            <row>
+              <entry>c. 13000 BCE</entry>
+              <entry>First peoples arrive in North America</entry>
+              <entry>Foundation of Indigenous civilizations</entry>
+            </row>
+            <row>
+              <entry>1497</entry>
+              <entry>John Cabot's voyage to Newfoundland</entry>
+              <entry>First documented European contact in the era of exploration</entry>
+            </row>
+            <row>
+              <entry>1534</entry>
+              <entry>Jacques Cartier explores the Gulf of St. Lawrence</entry>
+              <entry>Beginning of French claim to Canada</entry>
+            </row>
+            <row>
+              <entry>1608</entry>
+              <entry>Samuel de Champlain founds Québec City</entry>
+              <entry>Establishment of the first permanent French settlement</entry>
+            </row>
+            <row>
+              <entry>1763</entry>
+              <entry>Treaty of Paris — France cedes New France to Britain</entry>
+              <entry>Transition to British colonial rule</entry>
+            </row>
+            <row>
+              <entry>1812–1815</entry>
+              <entry>War of 1812</entry>
+              <entry>Defence against US invasion; growth of Canadian identity</entry>
+            </row>
+            <row>
+              <entry>1867</entry>
+              <entry>Confederation — <cite>Constitution Act, 1867</cite></entry>
+              <entry>Birth of the Dominion of Canada as a self-governing entity</entry>
+            </row>
+            <row>
+              <entry>1885</entry>
+              <entry>Completion of the Canadian Pacific Railway</entry>
+              <entry>Connected the country coast-to-coast; enabled western settlement</entry>
+            </row>
+            <row>
+              <entry>1914–1918</entry>
+              <entry>World War I</entry>
+              <entry>Over 60,000 Canadians killed; Canada emerged with greater
+              international status</entry>
+            </row>
+            <row>
+              <entry>1931</entry>
+              <entry>Statute of Westminster</entry>
+              <entry>Canada gains full legislative independence from Britain</entry>
+            </row>
+            <row>
+              <entry>1939–1945</entry>
+              <entry>World War II</entry>
+              <entry>Canada played a pivotal role; contributions at D-Day and
+              the Battle of the Atlantic</entry>
+            </row>
+            <row>
+              <entry>1965</entry>
+              <entry>The Maple Leaf flag adopted</entry>
+              <entry>New national symbol reflecting independent Canadian identity</entry>
+            </row>
+            <row>
+              <entry>1982</entry>
+              <entry>Constitution Act, 1982 and
+              <cite>Canadian Charter of Rights and Freedoms</cite></entry>
+              <entry>Full constitutional independence from Britain; enshrined
+              fundamental rights</entry>
+            </row>
+            <row>
+              <entry>1988</entry>
+              <entry><cite>Canadian Multiculturalism Act</cite></entry>
+              <entry>Officially recognized multiculturalism as fundamental
+              Canadian value</entry>
+            </row>
+            <row>
+              <entry>2015</entry>
+              <entry>Truth and Reconciliation Commission final report</entry>
+              <entry>94 Calls to Action to address legacy of residential schools</entry>
+            </row>
+            <!-- rev attribute marks new content added in 2026 revision -->
+            <row rev="new-2026">
+              <entry>2026</entry>
+              <entry>Canada's 159th anniversary of Confederation</entry>
+              <entry>Ongoing reconciliation, climate commitments, and
+              demographic growth</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+
+    <!-- ==================== Path to Modern Canada ==================== -->
+    <section id="modern-canada">
+      <title>The Twentieth Century and Beyond</title>
+      <p>The twentieth century saw Canada evolve from a British dominion into a
+      fully sovereign, multicultural nation. Landmark achievements include:</p>
+      <ul>
+        <li>Adoption of the <b>Maple Leaf flag</b> in 1965.</li>
+        <li>Patriation of the Constitution in <b>1982</b>, complete with the
+        <cite>Canadian Charter of Rights and Freedoms</cite>.</li>
+        <li>Passage of the <cite>Canadian Multiculturalism Act</cite> in 1988,
+        making Canada the first country in the world to enshrine
+        <term keyref="glossentry_multiculturalism">multiculturalism</term> in law.</li>
+        <li>The ongoing process of <b>Truth and Reconciliation</b> with Indigenous
+        peoples following the residential school system.</li>
+      </ul>
+      <note type="danger">The residential school system (c. 1831–1996) was a
+      state-sponsored cultural assimilation program that caused immeasurable harm
+      to Indigenous children, families, and communities. It has been recognized
+      as a form of cultural genocide by the Truth and Reconciliation Commission.
+      </note>
+    </section>
+
+  </conbody>
+
+</concept>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE glossentry PUBLIC "-//OASIS//DTD DITA Glossary Entry//EN" "glossentry.dtd">
+<!-- ============================================================
+     Glossary Entry: Tundra
+     Demonstrates: glossentry, glossterm, glossdef, glossBody,
+     glossPartOfSpeech, glossUsage, glossScopeNote, glossAlt,
+     glossSynonym, and cite within glossdef.
+     ============================================================ -->
+<glossentry id="glossentry_tundra">
+  <glossterm>Tundra</glossterm>
+  <glossdef>A biome characterized by treeless, flat or gently rolling terrain,
+    extremely cold temperatures, low precipitation, and a shallow layer of
+    soil above permanently frozen ground (<b>permafrost</b>). In Canada, tundra
+    covers much of Nunavut, the northern Northwest Territories, northern Quebec
+    (Nunavik), and Labrador.</glossdef>
+
+  <glossBody>
+    <glossPartOfSpeech value="noun"/>
+    <glossUsage>The word <i>tundra</i> comes from the Kildin Sámi word
+    <i>tūndâr</i>, meaning <q>uplands</q> or <q>treeless mountain tract</q>.
+    Canadian tundra represents approximately 25% of the nation's land area
+    and is one of Earth's most fragile ecosystems. It supports distinctive
+    wildlife including caribou, Arctic foxes, musk oxen, snowy owls, and
+    polar bears near the coast.</glossUsage>
+    <glossScopeNote>Climate change is causing <q>shrubification</q> of Arctic
+    tundra — the encroachment of shrub vegetation as temperatures rise —
+    which alters the ecosystem and accelerates warming through reduced
+    surface reflectivity (albedo). See the climate topic for further detail.
+    </glossScopeNote>
+    <glossAlt>
+      <glossSynonym>Arctic tundra</glossSynonym>
+      <glossSynonym>Alpine tundra</glossSynonym>
+    </glossAlt>
+  </glossBody>
+
+</glossentry>

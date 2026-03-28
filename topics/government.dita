@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<!-- ============================================================
+     Government of Canada — government.dita
+     Demonstrates: concept, section, simpletable, sl (simple list),
+     note (attention), conditional text (audience + platform),
+     xref, abbreviated-form, term, ph/@props, cite, u (underline),
+     and conkeyref.
+     ============================================================ -->
+<concept id="canada-government">
+  <title>Government of Canada</title>
+  <shortdesc>Canada operates as a federal parliamentary constitutional monarchy,
+    with a bicameral legislature, an independent judiciary, and a system that
+    divides powers between the federal government and
+    <ph keyref="province-count"/>.</shortdesc>
+
+  <prolog>
+    <author type="creator">DITA Example Authors</author>
+    <critdates>
+      <created date="2026-01-01"/>
+      <revised modified="2026-03-28"/>
+    </critdates>
+    <metadata>
+      <audience type="user" experiencelevel="general"/>
+      <category>Government</category>
+      <keywords>
+        <keyword>government</keyword>
+        <keyword>parliament</keyword>
+        <keyword>federal system</keyword>
+        <keyword>constitution</keyword>
+        <keyword>provinces</keyword>
+      </keywords>
+    </metadata>
+  </prolog>
+
+  <conbody>
+
+    <p>Canada's system of government is rooted in the Westminster parliamentary
+    tradition inherited from Britain, adapted over 150 years to reflect Canada's
+    federal character and multicultural realities. The foundational document is
+    the <cite>Constitution Act, 1867</cite>, as amended by the
+    <cite>Constitution Act, 1982</cite>.</p>
+
+    <note type="important" conref="conrefs.dita#conrefs/bilingual-note"/>
+
+    <!-- ==================== Three Branches of Government ==================== -->
+    <section id="three-branches">
+      <title>The Three Branches of Government</title>
+
+      <dl>
+        <dlentry>
+          <dt>Legislative Branch — <abbreviated-form keyref="glossentry_parliament"/></dt>
+          <dd>The Parliament of Canada is bicameral, consisting of:
+            <sl>
+              <sli>The <b>Senate</b> (upper house) — 105 appointed senators
+              representing regions</sli>
+              <sli>The <b>House of Commons</b> (lower house) — 338 elected Members
+              of Parliament (MPs)</sli>
+              <sli>The <b>Crown</b> — represented federally by the
+              Governor General</sli>
+            </sl>
+          </dd>
+        </dlentry>
+        <dlentry>
+          <dt>Executive Branch</dt>
+          <dd>Executive power is exercised by the <b>Prime Minister</b> and
+          <b>Cabinet</b> (the ministry), who must maintain the confidence of the
+          House of Commons. The Prime Minister is the leader of the party holding
+          the most seats in the House of Commons.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Judicial Branch</dt>
+          <dd>An independent judiciary interprets the law and the Constitution.
+          The <b>Supreme Court of Canada</b> is the final court of appeal,
+          consisting of nine justices appointed by the Governor General on the
+          advice of the Prime Minister.
+          <!-- Conditional text shown only to advanced audience -->
+          <ph audience="advanced"> By convention, three justices must be from
+          Quebec civil law tradition to ensure civil law expertise on the
+          bench.</ph></dd>
+        </dlentry>
+      </dl>
+    </section>
+
+    <!-- ==================== Federal vs Provincial Powers ==================== -->
+    <section id="division-of-powers">
+      <title>Division of Powers: Federal vs. Provincial</title>
+      <p>Under the <cite>Constitution Act, 1867</cite>, legislative authority is
+      divided between the federal and provincial governments:</p>
+
+      <!-- CALS table for two-column comparison -->
+      <table id="table-division-powers">
+        <title>Division of Legislative Powers</title>
+        <tgroup cols="2">
+          <colspec colname="federal"   colwidth="1*" colnum="1"/>
+          <colspec colname="provincial" colwidth="1*" colnum="2"/>
+          <thead>
+            <row>
+              <entry><b>Federal Jurisdiction</b></entry>
+              <entry><b>Provincial Jurisdiction</b></entry>
+            </row>
+          </thead>
+          <tbody>
+            <row>
+              <entry>National defence and foreign policy</entry>
+              <entry>Education</entry>
+            </row>
+            <row>
+              <entry>Criminal law</entry>
+              <entry>Healthcare (delivery)</entry>
+            </row>
+            <row>
+              <entry>Immigration and citizenship</entry>
+              <entry>Property and civil rights</entry>
+            </row>
+            <row>
+              <entry>Banking and currency</entry>
+              <entry>Municipal institutions</entry>
+            </row>
+            <row>
+              <entry>Inter-provincial trade and commerce</entry>
+              <entry>Natural resources (within province)</entry>
+            </row>
+            <row>
+              <entry>Indigenous affairs (s. 91(24))</entry>
+              <entry>Administration of justice</entry>
+            </row>
+            <row>
+              <entry>Postal service (Canada Post)</entry>
+              <entry>Highways and transportation within province</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+
+      <note type="attention">Areas of <u>shared jurisdiction</u> (concurrent
+      powers) include agriculture, immigration (operational programs), and the
+      environment. Federal law prevails in cases of direct conflict.</note>
+    </section>
+
+    <!-- ==================== Electoral System ==================== -->
+    <section id="electoral-system">
+      <title>Federal Electoral System</title>
+      <p>Canada uses a <b>first-past-the-post</b> (FPTP) electoral system for
+      federal elections. The country is divided into 338 electoral districts
+      (ridings), each electing one MP to the House of Commons. General elections
+      are held at least every five years; the <cite>Canada Elections Act</cite>
+      provides for fixed election dates every four years in October.</p>
+
+      <simpletable relcolwidth="1* 2*">
+        <sthead>
+          <stentry>Element</stentry>
+          <stentry>Detail</stentry>
+        </sthead>
+        <strow>
+          <stentry>Electoral System</stentry>
+          <stentry>Single-member plurality (first-past-the-post)</stentry>
+        </strow>
+        <strow>
+          <stentry>Number of Ridings</stentry>
+          <stentry>338</stentry>
+        </strow>
+        <strow>
+          <stentry>Voting Age</stentry>
+          <stentry>18 years or older</stentry>
+        </strow>
+        <strow>
+          <stentry>Fixed Election Date</stentry>
+          <stentry>Third Monday of October, every four years</stentry>
+        </strow>
+        <strow>
+          <stentry>Electoral Administrator</stentry>
+          <stentry>Elections Canada (independent, non-partisan agency)</stentry>
+        </strow>
+      </simpletable>
+
+      <!-- Platform-specific note (web only) -->
+      <note type="tip" platform="web">You can check your electoral district and
+      voter registration status online at the Elections Canada website.</note>
+    </section>
+
+    <!-- ==================== Charter of Rights ==================== -->
+    <section id="charter">
+      <title>Canadian Charter of Rights and Freedoms</title>
+      <p>Entrenched in the <cite>Constitution Act, 1982</cite>, the
+      <b>Canadian Charter of Rights and Freedoms</b> guarantees fundamental
+      rights to all Canadians and anyone present in Canada, including:</p>
+      <ul>
+        <li>Fundamental freedoms (conscience, expression, assembly, association)</li>
+        <li>Democratic rights (right to vote, regular elections)</li>
+        <li>Mobility rights (right to live and work anywhere in Canada)</li>
+        <li>Legal rights (life, liberty, and security of the person)</li>
+        <li>Equality rights (freedom from discrimination)</li>
+        <!-- audience="immigrant" — shown only when filtering for immigrants -->
+        <li audience="immigrant">Language rights: official minority language
+        education rights in applicable provinces and territories.</li>
+      </ul>
+      <p>For details on political divisions, see
+      <xref keyref="provinces-topic">Provinces and Territories of Canada</xref>.
+      To learn about obtaining Canadian citizenship, see
+      <xref keyref="citizenship-task">Applying for Canadian Citizenship</xref>.</p>
+    </section>
+
+  </conbody>
+
+</concept>

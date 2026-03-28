@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE glossentry PUBLIC "-//OASIS//DTD DITA Glossary Entry//EN" "glossentry.dtd">
+<!-- ============================================================
+     Glossary Entry: Multiculturalism
+     Demonstrates: glossentry, glossterm, glossdef, glossBody,
+     glossPartOfSpeech, glossUsage, glossScopeNote, glossAlt,
+     glossAbbreviation, glossSynonym, and cite.
+     ============================================================ -->
+<glossentry id="glossentry_multiculturalism">
+  <glossterm>Multiculturalism</glossterm>
+  <glossdef>The Canadian federal policy — and constitutional principle — that
+    all citizens, regardless of ethnic, cultural, linguistic, or religious
+    background, are equal participants in Canadian society, and that cultural
+    diversity is a shared value to be preserved and celebrated rather than
+    suppressed or assimilated.</glossdef>
+
+  <glossBody>
+    <glossPartOfSpeech value="noun"/>
+    <glossUsage>Canada was the first country in the world to adopt an official
+    multiculturalism policy (1971, under Prime Minister Pierre Elliott Trudeau)
+    and to enshrine multiculturalism in law through the
+    <cite>Canadian Multiculturalism Act</cite> (1988). Multiculturalism is also
+    affirmed in s. 27 of the <cite>Canadian Charter of Rights and Freedoms</cite>,
+    which directs courts to interpret the Charter in a manner consistent with the
+    preservation and enhancement of the multicultural heritage of Canadians.
+    The policy contrasts with the <q>melting pot</q> model associated with
+    the United States, instead envisioning a <q>cultural mosaic</q> in which
+    individual cultures retain their identities.</glossUsage>
+    <glossScopeNote>Multiculturalism policy applies at the federal level.
+    Provincial policies on cultural integration vary. Critics argue that
+    multiculturalism can impede social cohesion; proponents argue it generates
+    economic and social benefits through diversity. The policy continues to
+    be debated and evolving.</glossScopeNote>
+    <glossAlt>
+      <glossAbbreviation>Canadian Multiculturalism</glossAbbreviation>
+      <glossSynonym>Cultural mosaic</glossSynonym>
+      <glossSynonym>Official multiculturalism policy</glossSynonym>
+    </glossAlt>
+  </glossBody>
+
+</glossentry>

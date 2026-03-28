@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE glossentry PUBLIC "-//OASIS//DTD DITA Glossary Entry//EN" "glossentry.dtd">
+<!-- ============================================================
+     Glossary Entry: Parliament
+     Demonstrates: glossentry, glossterm, glossdef, glossBody,
+     glossPartOfSpeech, glossUsage, glossAlt, glossAbbreviation,
+     and glossSynonym.
+     ============================================================ -->
+<glossentry id="glossentry_parliament">
+  <glossterm>Parliament of Canada</glossterm>
+  <glossdef>The supreme legislative body of Canada, consisting of three
+    components: the <b>Crown</b> (represented by the Governor General), the
+    <b>Senate</b> (upper house, 105 appointed senators), and the
+    <b>House of Commons</b> (lower house, 338 elected members). Together,
+    these three elements must pass legislation for it to become law.</glossdef>
+
+  <glossBody>
+    <glossPartOfSpeech value="noun"/>
+    <glossUsage>The Parliament of Canada sits in the Centre Block of the
+    Parliament Buildings on Parliament Hill in Ottawa, Ontario. Bills may be
+    introduced in either chamber (except money bills, which must originate in
+    the House of Commons), and must pass both chambers before receiving
+    Royal Assent from the Governor General.</glossUsage>
+    <glossScopeNote>This term refers specifically to the <i>federal</i>
+    parliament. Each province has its own legislature (called a
+    <q>Legislative Assembly</q> in most provinces, or the
+    <q>National Assembly</q> in Quebec), which is not part of the
+    federal Parliament.</glossScopeNote>
+    <glossAlt>
+      <glossAbbreviation>Parliament</glossAbbreviation>
+      <glossSynonym>Canadian Parliament</glossSynonym>
+      <glossSynonym>Federal legislature</glossSynonym>
+    </glossAlt>
+  </glossBody>
+
+</glossentry>

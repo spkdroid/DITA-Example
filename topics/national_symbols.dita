@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<!-- ============================================================
+     National Symbols of Canada — national_symbols.dita
+     Demonstrates: reference topic (appendix), refbody, section,
+     fig/image with multiple figures, simpletable, properties
+     table, note (tip), cite, b, i, sl (simple list), and keyref.
+     ============================================================ -->
+<reference id="canada-national-symbols">
+  <title>National Symbols of Canada</title>
+  <shortdesc>Canada's national symbols represent its identity, values, history,
+    and natural environment — from the iconic maple leaf to the resilient
+    beaver.</shortdesc>
+
+  <prolog>
+    <author type="creator">DITA Example Authors</author>
+    <critdates>
+      <created date="2026-01-01"/>
+      <revised modified="2026-03-28"/>
+    </critdates>
+    <metadata>
+      <audience type="user" experiencelevel="general"/>
+      <category>Reference — Appendix</category>
+      <keywords>
+        <keyword>national symbols</keyword>
+        <keyword>maple leaf</keyword>
+        <keyword>beaver</keyword>
+        <keyword>flag</keyword>
+        <keyword>coat of arms</keyword>
+        <keyword>anthem</keyword>
+      </keywords>
+    </metadata>
+  </prolog>
+
+  <refbody>
+
+    <section id="symbols-intro">
+      <title>Overview</title>
+      <p>Canada's national symbols have evolved over centuries, blending
+      Indigenous, French, and British heritage into a distinct national identity.
+      Many symbols were formally adopted only in the 20th century as Canada
+      asserted its independence and unique character on the world stage.</p>
+    </section>
+
+    <!-- ==================== Major National Symbols (Properties Table) ==================== -->
+    <properties id="national-symbols-properties">
+      <prophead>
+        <proptypehd>Symbol</proptypehd>
+        <propvaluehd>Name / Description</propvaluehd>
+        <propdeschd>Significance and History</propdeschd>
+      </prophead>
+      <property>
+        <proptype>National Flag</proptype>
+        <propvalue>The Maple Leaf Flag (<i>l'Unifolié</i>)</propvalue>
+        <propdesc>Adopted February 15, 1965; features a red maple leaf on a
+        white square flanked by two red bars. Replaced the Canadian Red
+        Ensign after heated national debate. February 15 is celebrated
+        as <b>Flag Day</b>.</propdesc>
+      </property>
+      <property>
+        <proptype>National Anthem</proptype>
+        <propvalue><i>O Canada</i></propvalue>
+        <propdesc>Originally composed in French by Calixa Lavallée in 1880;
+        the English version was written in 1906. Officially adopted as the
+        national anthem under the <cite>National Anthem Act</cite> in 1980.
+        The lyrics were updated in 2018 to use gender-neutral language.</propdesc>
+      </property>
+      <property>
+        <proptype>National Coat of Arms</proptype>
+        <propvalue>Arms of Canada</propvalue>
+        <propdesc>Granted by Royal Proclamation of King George V in 1921;
+        updated in 1994 to include an Indigenous element. Features the
+        English lion, Scottish lion, French fleur-de-lis, and Irish harp,
+        plus a sprig of maple leaves.</propdesc>
+      </property>
+      <property>
+        <proptype>Official Animal Symbol (Mammal)</proptype>
+        <propvalue>North American Beaver (<i>Castor canadensis</i>)</propvalue>
+        <propdesc>Canada's national animal; symbol of the fur trade era that
+        funded much of early European exploration of Canada. Recognized by
+        the <cite>National Symbol of Canada Act</cite> (1975).</propdesc>
+      </property>
+      <property>
+        <proptype>Official Tartan</proptype>
+        <propvalue>Canadian Tartan</propvalue>
+        <propdesc>Designed by David Weiser in 1964; features maple leaf green,
+        gold of wheat, red of maple leaf in autumn, brown of Canadian Shield,
+        white of snow, and blue of lakes and water.</propdesc>
+      </property>
+      <property>
+        <proptype>Official Horse</proptype>
+        <propvalue>Canadian Horse (<i>Cheval Canadien</i>)</propvalue>
+        <propdesc>A heritage breed developed from horses brought by French
+        colonists in the 17th century; recognized as the national horse
+        in 2002.</propdesc>
+      </property>
+      <property>
+        <proptype>National Sport (Winter)</proptype>
+        <propvalue>Ice Hockey</propvalue>
+        <propdesc>Canada's <i>de facto</i> national winter sport; the NHL was
+        founded in Montreal in 1917. Recognized alongside lacrosse as national
+        sports under the <cite>National Sports of Canada Act</cite> (1994).
+        </propdesc>
+      </property>
+      <property>
+        <proptype>National Sport (Summer)</proptype>
+        <propvalue>Lacrosse</propvalue>
+        <propdesc>Has Indigenous origins; one of North America's oldest team
+        sports. Recognized as Canada's official national summer sport under
+        the <cite>National Sports of Canada Act</cite> (1994).</propdesc>
+      </property>
+      <property>
+        <proptype>National Tree</proptype>
+        <propvalue>Maple Tree (<i>Acer</i> species)</propvalue>
+        <propdesc>Eleven species of maple are native to Canada. The maple
+        leaf has been a symbol of Canada since the 18th century and appears
+        on the national flag and coat of arms.</propdesc>
+      </property>
+      <property>
+        <proptype>National Bird</proptype>
+        <propvalue>Canada Jay (<i>Perisoreus canadensis</i>)</propvalue>
+        <propdesc>Selected through a public vote organized by the Royal
+        Canadian Geographic Society (2016); known as the
+        <q>lumberjack bird</q> for its year-round presence in boreal forests.
+        </propdesc>
+      </property>
+    </properties>
+
+    <!-- ==================== Provincial Flowers ==================== -->
+    <section id="provincial-flowers">
+      <title>Provincial and Territorial Floral Emblems</title>
+      <simpletable relcolwidth="1.5* 2*">
+        <sthead>
+          <stentry>Province / Territory</stentry>
+          <stentry>Official Floral Emblem</stentry>
+        </sthead>
+        <strow><stentry>Ontario</stentry><stentry>White Trillium</stentry></strow>
+        <strow><stentry>Quebec</stentry><stentry>Blue Flag Iris</stentry></strow>
+        <strow><stentry>British Columbia</stentry><stentry>Pacific Dogwood</stentry></strow>
+        <strow><stentry>Alberta</stentry><stentry>Wild Rose</stentry></strow>
+        <strow><stentry>Manitoba</stentry><stentry>Prairie Crocus</stentry></strow>
+        <strow><stentry>Saskatchewan</stentry><stentry>Western Red Lily</stentry></strow>
+        <strow><stentry>Nova Scotia</stentry><stentry>Mayflower (Trailing Arbutus)</stentry></strow>
+        <strow><stentry>New Brunswick</stentry><stentry>Purple Violet</stentry></strow>
+        <strow><stentry>Newfoundland and Labrador</stentry><stentry>Pitcher Plant</stentry></strow>
+        <strow><stentry>Prince Edward Island</stentry><stentry>Lady's Slipper</stentry></strow>
+        <strow><stentry>Northwest Territories</stentry><stentry>Mountain Avens</stentry></strow>
+        <strow><stentry>Yukon</stentry><stentry>Fireweed</stentry></strow>
+        <strow><stentry>Nunavut</stentry><stentry>Purple Saxifrage</stentry></strow>
+      </simpletable>
+    </section>
+
+    <!-- ==================== The National Flag Figure ==================== -->
+    <section id="flag-detail">
+      <title>The National Flag</title>
+      <p>The Maple Leaf Flag has three vertical bands: red, white (with a
+      centred 11-point red maple leaf), and red. The proportions are 1:2 width
+      to length. The red colour is officially <b>PMS 032</b> (Pantone Matching
+      System).</p>
+      <fig id="fig-national-flag">
+        <title>The National Flag of Canada</title>
+        <desc>The Maple Leaf Flag (<i>l'Unifolié</i>), adopted February 15, 1965.
+        Red and white, with a stylized 11-point red maple leaf at centre.</desc>
+        <image href="../images/canada_flag.png" placement="break" width="400px">
+          <alt>The national flag of Canada: red-white-red triband with a red
+          maple leaf centred on the white band</alt>
+        </image>
+      </fig>
+      <note type="tip">The maple leaf on the flag has exactly
+      <b>11 points</b> — a stylized design chosen for clarity when the flag
+      is flying in wind.</note>
+    </section>
+
+    <!-- ==================== National Motto ==================== -->
+    <section id="national-motto">
+      <title>National Motto</title>
+      <p>Canada's national motto is <b><i>A Mari Usque Ad Mare</i></b> —
+      Latin for <q>From Sea to Sea</q>. It is taken from Psalm 72:8 in the
+      Bible and was incorporated into the Coat of Arms in 1921. It reflects
+      Canada's geographic span from the Atlantic to the Pacific Ocean.</p>
+      <p>Canada's official motto is displayed on the Coat of Arms. The phrase
+      encircling the base reads in Latin and is rendered in the arms'
+      scroll below the shield.</p>
+    </section>
+
+    <!-- ==================== Quick Reference Simple List ==================== -->
+    <section id="quick-reference">
+      <title>Quick Reference: National Symbols at a Glance</title>
+      <sl>
+        <sli><b>Flag:</b> Maple Leaf Flag (1965)</sli>
+        <sli><b>Anthem:</b> <i>O Canada</i> (1980)</sli>
+        <sli><b>Animal:</b> Beaver</sli>
+        <sli><b>Bird:</b> Canada Jay</sli>
+        <sli><b>Tree:</b> Maple</sli>
+        <sli><b>Horse:</b> Canadian Horse</sli>
+        <sli><b>Winter Sport:</b> Ice Hockey</sli>
+        <sli><b>Summer Sport:</b> Lacrosse</sli>
+        <sli><b>Motto:</b> <i>A Mari Usque Ad Mare</i></sli>
+        <sli><b>Currency:</b> <ph keyref="currency"/></sli>
+      </sl>
+    </section>
+
+  </refbody>
+
+  <related-links>
+    <link keyref="canada-gov-website"/>
+    <link href="../topics/history.dita">
+      <linktext>History of Canada — Context for National Symbols</linktext>
+    </link>
+    <link href="../topics/culture.dita">
+      <linktext>Culture of Canada</linktext>
+    </link>
+  </related-links>
+
+</reference>

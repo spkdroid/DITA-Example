@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE val PUBLIC "-//OASIS//DTD DITA DITAVAL//EN" "ditaval.dtd">
+<!-- ============================================================
+     DITAVAL Filtering File — canada.ditaval
+     Controls conditional text inclusion/exclusion during build.
+     Demonstrates: prop (include/exclude/flag), revprop, style,
+     and multiple conditional attributes (audience, platform,
+     product, props, rev).
+     ============================================================ -->
+<val>
+
+  <!-- ==================== Audience Conditions ==================== -->
+  <!-- Include tourist and immigrant content; exclude advanced/developer content -->
+  <prop att="audience" val="tourist"    action="include"/>
+  <prop att="audience" val="immigrant"  action="include"/>
+  <prop att="audience" val="advanced"   action="exclude"/>
+  <prop att="audience" val="developer"  action="exclude"/>
+
+  <!-- ==================== Platform Conditions ==================== -->
+  <!-- Build for web output; exclude print-only content -->
+  <prop att="platform" val="web"        action="include"/>
+  <prop att="platform" val="print"      action="exclude"/>
+
+  <!-- ==================== Product Conditions ==================== -->
+  <prop att="product" val="canada-guide" action="include"/>
+  <prop att="product" val="premium"      action="exclude"/>
+
+  <!-- ==================== Custom Props Conditions ==================== -->
+  <!-- Use otherprops or props for custom filtering -->
+  <prop att="props" val="draft"         action="exclude"/>
+  <prop att="props" val="archived"      action="exclude"/>
+
+  <!-- ==================== Revision Flags ==================== -->
+  <!-- Flag new-2026 revisions with a change bar and colour highlight -->
+  <revprop val="new-2026"
+           action="flag"
+           changebar="yes">
+    <startflag imageref="images/new-flag.png">
+      <alt-text>New in 2026</alt-text>
+    </startflag>
+  </revprop>
+
+  <!-- Flag deprecated content for visibility -->
+  <revprop val="deprecated"
+           action="flag">
+    <startflag>
+      <alt-text>Deprecated</alt-text>
+    </startflag>
+  </revprop>
+
+</val>

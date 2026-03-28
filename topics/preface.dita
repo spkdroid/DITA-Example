@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<!-- ============================================================
+     Preface — preface.dita
+     Demonstrates: generic topic type, shortdesc, prolog,
+     metadata, dl (definition list), ul with audience conditions,
+     section, keyref, cite, and audience filtering.
+     ============================================================ -->
+<topic id="canada-preface">
+  <title>Preface</title>
+  <shortdesc>This comprehensive guide explores <keyword keyref="canada-name"/> — its
+    geography, history, government, economy, and culture — and provides step-by-step
+    guidance for those pursuing Canadian citizenship.</shortdesc>
+
+  <prolog>
+    <author type="creator">DITA Example Authors</author>
+    <critdates>
+      <created date="2026-01-01"/>
+      <revised modified="2026-03-28"/>
+    </critdates>
+    <metadata>
+      <audience type="user" experiencelevel="general"/>
+      <category>Front Matter</category>
+      <keywords>
+        <keyword>preface</keyword>
+        <keyword>introduction</keyword>
+        <keyword>Canada guide</keyword>
+      </keywords>
+    </metadata>
+  </prolog>
+
+  <body>
+    <p>Welcome to <cite>Canada: A Comprehensive Guide</cite>. This publication brings
+    together authoritative information about <keyword keyref="canada-name"/> in a
+    structured, accessible format suitable for newcomers, travellers, and anyone
+    curious about one of the world's great nations.</p>
+
+    <p>Canada is a country of extraordinary contrasts — soaring mountain ranges and
+    vast prairies, cosmopolitan cities and remote Arctic wilderness, Indigenous
+    cultures thousands of years old alongside immigrant communities from every
+    corner of the globe.</p>
+
+    <section id="how-to-use-guide">
+      <title>How to Use This Guide</title>
+      <p>The guide is organized into the following chapters:</p>
+      <dl>
+        <dlentry>
+          <dt>Overview and Geography</dt>
+          <dd>High-level introduction to Canada's physical setting, key facts,
+          and regional geography.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>History</dt>
+          <dd>A chronological account of major events that shaped modern Canada,
+          from Indigenous civilizations to Confederation and beyond.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Government and Provinces</dt>
+          <dd>Canada's federal parliamentary system, the roles of provinces and
+          territories, and the structure of governance.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Economy</dt>
+          <dd>Key industries, trade relationships, and economic indicators.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Culture</dt>
+          <dd>Arts, languages, multicultural identity, and national traditions.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Citizenship Guide</dt>
+          <dd>Step-by-step task guidance for applying for Canadian citizenship.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Travel Troubleshooting</dt>
+          <dd>Solutions to common issues encountered when travelling to Canada.</dd>
+        </dlentry>
+      </dl>
+    </section>
+
+    <section id="intended-audience">
+      <title>Intended Audience</title>
+      <p>This guide is written for a broad audience, including:</p>
+      <ul>
+        <!-- Conditional list items filtered by audience attribute -->
+        <li audience="tourist">Tourists and travellers planning a visit to Canada.</li>
+        <li audience="immigrant">Newcomers and immigrants seeking to understand
+          their adopted country and navigate settlement services.</li>
+        <li>Students and educators using Canada as a case study in geography,
+          political science, or cultural studies.</li>
+        <li>General readers with a curiosity about Canadian affairs.</li>
+      </ul>
+    </section>
+
+    <section id="conventions">
+      <title>Conventions Used in This Guide</title>
+      <p>The following typographic conventions are used throughout:</p>
+      <simpletable relcolwidth="1* 3*">
+        <sthead>
+          <stentry>Convention</stentry>
+          <stentry>Meaning</stentry>
+        </sthead>
+        <strow>
+          <stentry><b>Bold text</b></stentry>
+          <stentry>Key terms, UI elements, and important concepts on first use.</stentry>
+        </strow>
+        <strow>
+          <stentry><i>Italic text</i></stentry>
+          <stentry>Titles of legislation, publications, and foreign-language phrases.</stentry>
+        </strow>
+        <strow>
+          <stentry><tt>Monospace text</tt></stentry>
+          <stentry>Application codes, form identifiers, and reference numbers.</stentry>
+        </strow>
+      </simpletable>
+    </section>
+  </body>
+</topic>

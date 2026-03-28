@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE bookmap PUBLIC "-//OASIS//DTD DITA BookMap//EN" "bookmap.dtd">
+<!-- ============================================================
+     Canada: A Comprehensive Guide
+     Main Bookmap — demonstrates DITA bookmap specialization,
+     front/back matter, key definitions, reltable, chunk,
+     collection-type, linking, navtitle, topichead, and metadata.
+     ============================================================ -->
+<bookmap id="canada-publication" xml:lang="en-CA">
+
+  <!-- ==================== Book Title ==================== -->
+  <booktitle>
+    <mainbooktitle>Canada: A Comprehensive Guide</mainbooktitle>
+    <booktitlealt>Discover Canada</booktitlealt>
+  </booktitle>
+
+  <!-- ==================== Book Metadata ==================== -->
+  <bookmeta>
+    <author type="creator">DITA Example Authors</author>
+    <author type="contributor">Canadian Heritage Committee</author>
+    <source>Original Content — DITA Example Project</source>
+    <publisher>DITA Publishing House</publisher>
+    <critdates>
+      <created date="2026-01-01"/>
+      <revised modified="2026-03-28"/>
+    </critdates>
+    <bookrights>
+      <bookowner>
+        <organization>DITA Example Organization</organization>
+      </bookowner>
+      <bookrestriction value="unclassified"/>
+    </bookrights>
+    <bookid>
+      <isbn>978-0-000-00000-0</isbn>
+      <edition>First Edition</edition>
+      <volume>1</volume>
+      <maintainer>
+        <organization>DITA Example Organization</organization>
+      </maintainer>
+    </bookid>
+    <bookchangehistory>
+      <approved>
+        <organization>Editorial Board</organization>
+        <completed>
+          <year>2026</year><month>03</month><day>28</day>
+        </completed>
+      </approved>
+    </bookchangehistory>
+    <keywords>
+      <keyword>Canada</keyword>
+      <keyword>geography</keyword>
+      <keyword>government</keyword>
+      <keyword>culture</keyword>
+      <keyword>citizenship</keyword>
+    </keywords>
+    <audience type="user" experiencelevel="general" job="exploring"/>
+  </bookmeta>
+
+  <!-- ==================== Key Definitions Map ==================== -->
+  <!-- processing-role="resource-only" — included for keys, not navigation -->
+  <mapref href="keys/canada_keys.ditamap" processing-role="resource-only"/>
+
+  <!-- ==================== Content Reference Warehouse ==================== -->
+  <!-- processing-role="resource-only" — not rendered, used only for conref -->
+  <topicref href="topics/conrefs.dita" processing-role="resource-only"/>
+
+  <!-- ==================== Front Matter ==================== -->
+  <frontmatter>
+    <booklists>
+      <toc/>
+      <figurelist/>
+      <tablelist/>
+    </booklists>
+    <preface href="topics/preface.dita">
+      <topicmeta>
+        <navtitle>Preface</navtitle>
+      </topicmeta>
+    </preface>
+  </frontmatter>
+
+  <!-- ==================== Chapter 1: Overview and Geography ==================== -->
+  <!-- collection-type="sequence" — indicates ordered reading sequence -->
+  <chapter href="topics/overview.dita" collection-type="sequence">
+    <topicmeta>
+      <navtitle>Overview of Canada</navtitle>
+    </topicmeta>
+    <!-- chunk="combine" merges subtopics into parent output (e.g., single HTML page) -->
+    <topicref href="topics/geography.dita" chunk="combine"/>
+    <topicref href="topics/climate.dita"/>
+  </chapter>
+
+  <!-- ==================== Chapter 2: History ==================== -->
+  <chapter href="topics/history.dita"/>
+
+  <!-- ==================== Chapter 3: Government and Provinces ==================== -->
+  <!-- collection-type="family" — bidirectional links among siblings -->
+  <chapter href="topics/government.dita" collection-type="family">
+    <topicref href="topics/provinces.dita"/>
+  </chapter>
+
+  <!-- ==================== Chapter 4: Economy ==================== -->
+  <chapter href="topics/economy.dita"/>
+
+  <!-- ==================== Chapter 5: Culture ==================== -->
+  <chapter href="topics/culture.dita"/>
+
+  <!-- ==================== Chapter 6: Citizenship Guide ==================== -->
+  <chapter href="topics/apply_citizenship.dita">
+    <topicmeta>
+      <navtitle>Applying for Canadian Citizenship</navtitle>
+      <audience type="user" job="administering"/>
+    </topicmeta>
+  </chapter>
+
+  <!-- ==================== Chapter 7: Travel Troubleshooting ==================== -->
+  <chapter href="topics/travel_troubleshooting.dita"/>
+
+  <!-- ==================== Back Matter ==================== -->
+  <backmatter>
+    <appendix href="topics/national_symbols.dita">
+      <topicmeta>
+        <navtitle>Appendix A: National Symbols of Canada</navtitle>
+      </topicmeta>
+    </appendix>
+    <booklists>
+      <!-- topichead — navigation node with no associated topic file -->
+      <glossarylist>
+        <topicref href="topics/glossary/glossentry_bilingualism.dita"/>
+        <topicref href="topics/glossary/glossentry_confederation.dita"/>
+        <topicref href="topics/glossary/glossentry_multiculturalism.dita"/>
+        <topicref href="topics/glossary/glossentry_parliament.dita"/>
+        <topicref href="topics/glossary/glossentry_tundra.dita"/>
+      </glossarylist>
+      <indexlist/>
+    </booklists>
+  </backmatter>
+
+  <!-- ==================== Relationship Table ==================== -->
+  <!-- reltable — defines non-hierarchical topic relationships for linking -->
+  <reltable title="Topic Relationships">
+    <relheader>
+      <!-- relcolspec — declares type for each column; controls link direction -->
+      <relcolspec type="concept"    linking="sourceonly"/>
+      <relcolspec type="reference"  linking="targetonly"/>
+      <relcolspec type="task"       linking="targetonly"/>
+    </relheader>
+    <!-- Row 1: Government concept → Provinces reference + Citizenship task -->
+    <relrow>
+      <relcell>
+        <topicref href="topics/government.dita"/>
+      </relcell>
+      <relcell>
+        <topicref href="topics/provinces.dita"/>
+      </relcell>
+      <relcell>
+        <topicref href="topics/apply_citizenship.dita"/>
+      </relcell>
+    </relrow>
+    <!-- Row 2: Overview concept → Economy + Provinces references -->
+    <relrow>
+      <relcell>
+        <topicref href="topics/overview.dita"/>
+      </relcell>
+      <relcell>
+        <topicref href="topics/economy.dita"/>
+        <topicref href="topics/provinces.dita"/>
+      </relcell>
+      <relcell/>
+    </relrow>
+    <!-- Row 3: Geography concept → Climate reference -->
+    <relrow>
+      <relcell>
+        <topicref href="topics/geography.dita"/>
+      </relcell>
+      <relcell>
+        <topicref href="topics/climate.dita"/>
+      </relcell>
+      <relcell/>
+    </relrow>
+    <!-- Row 4: Culture concept → Citizenship task -->
+    <relrow>
+      <relcell>
+        <topicref href="topics/culture.dita"/>
+      </relcell>
+      <relcell/>
+      <relcell>
+        <topicref href="topics/apply_citizenship.dita"/>
+      </relcell>
+    </relrow>
+  </reltable>
+
+</bookmap>

@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<!-- ============================================================
+     Climate of Canada — climate.dita
+     Demonstrates: reference topic, refbody, properties table,
+     section, simpletable, audience conditions (tourist/immigrant),
+     platform conditions, note (caution via conref), sub element,
+     xref, and fig/image.
+     ============================================================ -->
+<reference id="canada-climate">
+  <title>Climate of Canada</title>
+  <shortdesc>Canada's climate is highly variable, ranging from the temperate
+    rain forests of British Columbia to the subarctic conditions of the
+    Northwest Territories and Nunavut, demanding careful seasonal preparation
+    for travel and settlement.</shortdesc>
+
+  <prolog>
+    <author type="creator">DITA Example Authors</author>
+    <critdates>
+      <created date="2026-01-01"/>
+      <revised modified="2026-03-28"/>
+    </critdates>
+    <metadata>
+      <audience type="user" experiencelevel="general"/>
+      <category>Climate and Environment</category>
+      <keywords>
+        <keyword>climate</keyword>
+        <keyword>weather</keyword>
+        <keyword>seasons</keyword>
+        <keyword>temperature</keyword>
+        <keyword>precipitation</keyword>
+      </keywords>
+    </metadata>
+  </prolog>
+
+  <refbody>
+
+    <section id="climate-overview">
+      <title>Overview</title>
+      <p>Because of its vast size, Canada encompasses several major climate zones.
+      No single description captures the full range of Canadian weather: a summer
+      day in Windsor, Ontario may reach 35°C while the same day brings sub-zero
+      temperatures to Resolute Bay, Nunavut.</p>
+      <note type="caution" conref="conrefs.dita#conrefs/climate-caution"/>
+    </section>
+
+    <!-- ==================== Climate Zones Properties Table ==================== -->
+    <properties id="climate-zones">
+      <prophead>
+        <proptypehd>Climate Zone</proptypehd>
+        <propvaluehd>Region</propvaluehd>
+        <propdeschd>Characteristics</propdeschd>
+      </prophead>
+      <property>
+        <proptype>Oceanic / Temperate Rainforest</proptype>
+        <propvalue>Coastal British Columbia</propvalue>
+        <propdesc>Mild, wet winters; warm, dry summers. Vancouver averages
+        3.0°C in January and 22°C in July</propdesc>
+      </property>
+      <property>
+        <proptype>Semi-Arid / Continental</proptype>
+        <propvalue>Interior BC, Alberta, Saskatchewan, Manitoba</propvalue>
+        <propdesc>Hot, dry summers; cold winters with significant snowfall.
+        Chinook winds moderate Alberta winters periodically</propdesc>
+      </property>
+      <property>
+        <proptype>Humid Continental</proptype>
+        <propvalue>Southern Ontario and Quebec</propvalue>
+        <propdesc>Warm, humid summers; cold, snowy winters. Toronto averages
+        −4°C in January and 27°C in July</propdesc>
+      </property>
+      <property>
+        <proptype>Humid Continental (Modified)</proptype>
+        <propvalue>Atlantic Provinces</propvalue>
+        <propdesc>Heavily influenced by the Atlantic Ocean; moderate temperatures,
+        significant precipitation, and frequent fog (especially Newfoundland)</propdesc>
+      </property>
+      <property>
+        <proptype>Subarctic</proptype>
+        <propvalue>Northern Ontario, Quebec, most of the territories</propvalue>
+        <propdesc>Very cold winters (below −40°C possible); short, cool summers;
+        permafrost in the northernmost areas</propdesc>
+      </property>
+      <property>
+        <proptype>Arctic / Polar</proptype>
+        <propvalue>Nunavut, northern territories, Arctic Archipelago</propvalue>
+        <propdesc>Extreme cold year-round; Arctic tundra and sea ice; polar night
+        in winter and midnight sun in summer</propdesc>
+      </property>
+    </properties>
+
+    <!-- ==================== Seasonal Guide (audience-conditional) ==================== -->
+    <section id="seasonal-guide" audience="tourist">
+      <title>Seasonal Travel Guide</title>
+      <p>Canada is a year-round destination, but each season offers distinctly
+      different experiences:</p>
+      <simpletable relcolwidth="1* 2* 2*">
+        <sthead>
+          <stentry>Season</stentry>
+          <stentry>Typical Conditions</stentry>
+          <stentry>Best Activities</stentry>
+        </sthead>
+        <strow>
+          <stentry><b>Spring</b> (Mar–May)</stentry>
+          <stentry>Variable; warming temperatures; some regions still 
+          experiencing snow in March</stentry>
+          <stentry>Maple syrup festivals (Quebec, Ontario); wildlife
+          watching; tulip festival in Ottawa</stentry>
+        </strow>
+        <strow>
+          <stentry><b>Summer</b> (Jun–Aug)</stentry>
+          <stentry>Warm to hot; 20–35°C in most urban centres; high humidity
+          in Ontario and Quebec</stentry>
+          <stentry>Hiking, camping, national parks, festivals, beach
+          activities; whale watching (St. Lawrence)</stentry>
+        </strow>
+        <strow>
+          <stentry><b>Autumn</b> (Sep–Nov)</stentry>
+          <stentry>Cooling rapidly; spectacular fall foliage in eastern Canada;
+          first snow possible in October in many regions</stentry>
+          <stentry>Fall foliage drives (Ontario, Quebec, Maritimes);
+          harvest festivals; Thanksgiving celebrations</stentry>
+        </strow>
+        <strow>
+          <stentry><b>Winter</b> (Dec–Feb)</stentry>
+          <stentry>Cold to severely cold (−10 to −30°C in many regions);
+          heavy snowfall in most of the country</stentry>
+          <stentry>Skiing (Whistler, Banff, Tremblant); Winter Carnival
+          (Quebec City); Northern Lights viewing; skating on the
+          Rideau Canal (Ottawa)</stentry>
+        </strow>
+      </simpletable>
+      <note type="tip" audience="tourist">Pack layers regardless of season.
+      Canadian weather can change rapidly, even in summer. Waterproof outerwear
+      is recommended for coastal regions.</note>
+    </section>
+
+    <!-- ==================== Temperature Records ==================== -->
+    <section id="temperature-records">
+      <title>Temperature Extremes</title>
+      <table id="table-temp-records">
+        <title>Canadian Temperature Records</title>
+        <tgroup cols="4">
+          <colspec colname="record"   colwidth="1.5*" colnum="1"/>
+          <colspec colname="temp"     colwidth="1*"   colnum="2"/>
+          <colspec colname="location" colwidth="1.5*" colnum="3"/>
+          <colspec colname="date"     colwidth="1*"   colnum="4"/>
+          <thead>
+            <row>
+              <entry><b>Record</b></entry>
+              <entry><b>Temperature</b></entry>
+              <entry><b>Location</b></entry>
+              <entry><b>Date</b></entry>
+            </row>
+          </thead>
+          <tbody>
+            <row>
+              <entry>Highest temperature ever recorded</entry>
+              <entry>49.6°C</entry>
+              <entry>Lytton, British Columbia</entry>
+              <entry>June 29, 2021</entry>
+            </row>
+            <row>
+              <entry>Lowest temperature ever recorded</entry>
+              <entry>−63.0°C</entry>
+              <entry>Snag, Yukon</entry>
+              <entry>February 3, 1947</entry>
+            </row>
+            <row>
+              <entry>Highest annual precipitation</entry>
+              <entry>~8,430 mm/yr</entry>
+              <entry>Henderson Lake, BC</entry>
+              <entry>Average</entry>
+            </row>
+            <row>
+              <entry>Coldest capital city (world)</entry>
+              <entry>Avg. −10.8°C (Jan)</entry>
+              <entry>Ottawa, Ontario</entry>
+              <entry>Average January</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+
+    <!-- ==================== Climate Change Note ==================== -->
+    <section id="climate-change" rev="new-2026">
+      <title>Climate Change in Canada</title>
+      <p>Canada is warming at <b>twice the global average rate</b>. Key observed
+      impacts include:</p>
+      <ul>
+        <li>Accelerating Arctic sea ice loss and permafrost thaw</li>
+        <li>Increased frequency and intensity of wildfires,
+        particularly in BC and Alberta</li>
+        <li>More severe summer heat domes (record 49.6°C in Lytton, BC, 2021)</li>
+        <li>Rising sea levels threatening Prince Edward Island
+        and Atlantic coastal communities</li>
+        <!-- immigrant audience may be concerned about settlement decisions -->
+        <li audience="immigrant">Changing climate conditions should inform
+        regional settlement planning, including proximity to fire risk zones
+        and flood plains.</li>
+      </ul>
+      <p>Canada has committed to reducing greenhouse gas (GHG) emissions
+      40–45% below 2005 levels by 2030 under the
+      <cite>Canadian Net-Zero Emissions Accountability Act</cite> (2021).</p>
+    </section>
+
+  </refbody>
+
+</reference>

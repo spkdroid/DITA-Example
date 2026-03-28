@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<!-- ============================================================
+     Overview of Canada — overview.dita
+     Demonstrates: concept, abstract/shortdesc, conref, keyref,
+     simpletable, ul, note (note + tip via conref), section,
+     example, related-links (link keyref), indexterm, sup,
+     term/@keyref, cite, abbreviated-form.
+     ============================================================ -->
+<concept id="canada-overview">
+  <title>Overview of Canada</title>
+
+  <!-- abstract wraps shortdesc and allows additional introductory content -->
+  <abstract>
+    <shortdesc><keyword keyref="canada-name"/> is the second-largest country in the
+    world, a federal parliamentary democracy and constitutional monarchy in North
+    America known for its vast landscapes, multicultural society, and high standard
+    of living.</shortdesc>
+    <p>From its Atlantic shores to the Pacific coast and north to the Arctic Ocean,
+    Canada encompasses <ph keyref="land-area"/> and is divided into
+    <ph keyref="province-count"/>.</p>
+  </abstract>
+
+  <prolog>
+    <author type="creator">DITA Example Authors</author>
+    <critdates>
+      <created date="2026-01-01"/>
+      <revised modified="2026-03-28"/>
+    </critdates>
+    <metadata>
+      <audience type="user" experiencelevel="general"/>
+      <category>Overview</category>
+      <keywords>
+        <keyword>Canada</keyword>
+        <keyword>overview</keyword>
+        <keyword>facts</keyword>
+      </keywords>
+      <prodinfo>
+        <prodname>Canada Guide</prodname>
+        <vrmlist>
+          <vrm version="1" release="2026" modification="0"/>
+        </vrmlist>
+      </prodinfo>
+    </metadata>
+    <!-- Index entries for back-of-book index -->
+    <resourceid id="overview-res" appname="canada-guide" appid="can-001"/>
+  </prolog>
+
+  <conbody>
+
+    <!-- conref pulls the reusable intro paragraph from the warehouse -->
+    <p conref="conrefs.dita#conrefs/canada-intro"/>
+
+    <p>The capital is <keyword keyref="capital-city"/>. Canada's official languages
+    are <ph keyref="official-languages"/>. With a population of
+    <ph keyref="population"/>, it is one of the most sparsely populated countries
+    relative to its enormous size.</p>
+
+    <note type="note">Canada consistently ranks among the top countries in the UN
+    Human Development Index for education, healthcare, and quality of life.</note>
+
+    <!-- ==================== Basic Facts Simpletable ==================== -->
+    <section id="basic-facts">
+      <title>Key Facts at a Glance</title>
+      <simpletable relcolwidth="1* 2*">
+        <sthead>
+          <stentry>Fact</stentry>
+          <stentry>Detail</stentry>
+        </sthead>
+        <strow>
+          <stentry>Capital City</stentry>
+          <stentry><keyword keyref="capital-city"/></stentry>
+        </strow>
+        <strow>
+          <stentry>Official Languages</stentry>
+          <stentry><ph keyref="official-languages"/></stentry>
+        </strow>
+        <strow>
+          <stentry>Population</stentry>
+          <stentry><ph keyref="population"/></stentry>
+        </strow>
+        <strow>
+          <stentry>Currency</stentry>
+          <stentry><ph keyref="currency"/></stentry>
+        </strow>
+        <strow>
+          <stentry>Total Area</stentry>
+          <!-- sup for superscript in measurement units -->
+          <stentry>9,984,670 km<sup>2</sup></stentry>
+        </strow>
+        <strow>
+          <stentry>Government Type</stentry>
+          <stentry>Federal parliamentary constitutional monarchy</stentry>
+        </strow>
+        <strow>
+          <stentry>Head of State</stentry>
+          <stentry>Monarch (represented by the Governor General in Canada)</stentry>
+        </strow>
+        <strow>
+          <stentry>Head of Government</stentry>
+          <stentry>Prime Minister</stentry>
+        </strow>
+        <strow>
+          <stentry>National Day</stentry>
+          <stentry>Canada Day — July 1 (anniversary of
+          <abbreviated-form keyref="glossentry_confederation"/>)</stentry>
+        </strow>
+      </simpletable>
+    </section>
+
+    <!-- ==================== Why Canada Stands Out ==================== -->
+    <section id="why-canada">
+      <title>Why Canada Stands Out</title>
+      <p>Canada distinguishes itself on the world stage for several reasons:</p>
+      <ul>
+        <li><b>Vast Natural Resources:</b> Canada holds immense reserves of
+        freshwater, oil, natural gas, timber, and minerals.</li>
+        <li><b>Multicultural Society:</b> Canada's policy of
+        <term keyref="glossentry_multiculturalism">multiculturalism</term> actively
+        embraces diversity and is enshrined in the
+        <cite>Canadian Multiculturalism Act</cite>.</li>
+        <li><b>Universal Healthcare:</b> Publicly funded healthcare is available
+        to all citizens and permanent residents.</li>
+        <!-- Conditional content: shown only when audience=immigrant -->
+        <li audience="immigrant"><b>Immigration Pathways:</b> Canada offers
+        numerous immigration streams through Express Entry, Provincial Nominee
+        Programs, and family sponsorship.</li>
+        <li><b>Strong Education System:</b> Canadian universities are globally
+        recognized for research output and academic quality.</li>
+        <li><b>Political Stability:</b> Long-standing democratic tradition with
+        consistent rule of law and protection of civil rights.</li>
+      </ul>
+      <!-- conref pulls the bilingual note from the warehouse -->
+      <note type="important" conref="conrefs.dita#conrefs/bilingual-note"/>
+    </section>
+
+    <!-- ==================== Canada's International Role ==================== -->
+    <!-- example element — illustrative use case within a concept -->
+    <example id="canada-international">
+      <title>Canada on the World Stage</title>
+      <p>Canada is a founding member of the <b>United Nations (UN)</b>, <b>NATO</b>,
+      <b>G7</b>, <b>G20</b>, and the <b>Commonwealth of Nations</b>. It participates
+      actively in international peacekeeping missions, climate change negotiations
+      (including the <cite>Paris Agreement</cite>), and global trade frameworks such
+      as the <cite>Comprehensive and Progressive Agreement for Trans-Pacific
+      Partnership (CPTPP)</cite> and the
+      <cite>Canada–United States–Mexico Agreement (CUSMA)</cite>.</p>
+      <note type="tip" rev="new-2026">As of 2026, Canada has free trade agreements
+      with over 50 countries, making it one of the world's most trade-connected
+      nations.</note>
+    </example>
+
+  </conbody>
+
+  <!-- related-links — manually authored links (complement reltable links) -->
+  <related-links>
+    <linkpool>
+      <link keyref="canada-gov-website"/>
+      <link href="geography.dita">
+        <linktext>Geography of Canada</linktext>
+      </link>
+      <link href="history.dita">
+        <linktext>History of Canada</linktext>
+      </link>
+      <link keyref="statscan-website">
+        <linktext>Statistics Canada — Official Data</linktext>
+      </link>
+    </linkpool>
+  </related-links>
+
+</concept>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE glossentry PUBLIC "-//OASIS//DTD DITA Glossary Entry//EN" "glossentry.dtd">
+<!-- ============================================================
+     Glossary Entry: Confederation
+     Demonstrates: glossentry, glossterm, glossdef, glossBody,
+     glossUsage, glossScopeNote, glossAlt (abbreviations/synonyms),
+     glossAbbreviation, and glossSynonym.
+     ============================================================ -->
+<glossentry id="glossentry_confederation">
+  <glossterm>Confederation</glossterm>
+  <glossdef>The political and constitutional union of the British North American
+    colonies of Canada (Ontario and Quebec), Nova Scotia, and New Brunswick on
+    July 1, 1867, creating the Dominion of Canada under the
+    <cite>Constitution Act, 1867</cite>.</glossdef>
+
+  <glossBody>
+    <glossPartOfSpeech value="noun"/>
+    <glossUsage>Used to describe both the specific event of 1867 and the general
+    concept of provinces joining the Canadian federation over time. Prince Edward
+    Island (1873), British Columbia (1871), Manitoba (1870), Saskatchewan and
+    Alberta (1905), and Newfoundland (1949) all joined after the original
+    Confederation.</glossUsage>
+    <glossScopeNote>In Canadian political discourse, <q>Confederation</q>
+    (capitalized) refers specifically to the 1867 event; <q>confederation</q>
+    (lowercase) may refer more broadly to the federal union.</glossScopeNote>
+    <glossAlt>
+      <!-- Abbreviated form used in text with abbreviated-form element -->
+      <glossAbbreviation>Confederation (1867)</glossAbbreviation>
+      <glossSynonym>Canadian Confederation</glossSynonym>
+      <glossSynonym>Dominion of Canada (formation)</glossSynonym>
+    </glossAlt>
+  </glossBody>
+
+</glossentry>

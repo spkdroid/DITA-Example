@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<!-- ============================================================
+     Geography of Canada — geography.dita
+     Demonstrates: concept, section, fig/image, dl (definition
+     list), sl (simple list), note (tip, caution), lq (long
+     quotation), xref (href + keyref), bodydiv, lines element,
+     indexterm (multi-level), and cite.
+     ============================================================ -->
+<concept id="canada-geography">
+  <title>Geography of Canada</title>
+  <shortdesc>Canada's geography is defined by extraordinary diversity — six distinct
+    physiographic regions ranging from Arctic tundra to fertile prairies, dense
+    boreal forests, and dramatic mountain ranges.</shortdesc>
+
+  <prolog>
+    <author type="creator">DITA Example Authors</author>
+    <critdates>
+      <created date="2026-01-01"/>
+      <revised modified="2026-03-28"/>
+    </critdates>
+    <metadata>
+      <audience type="user" experiencelevel="general"/>
+      <category>Geography</category>
+      <keywords>
+        <keyword>geography</keyword>
+        <keyword>regions</keyword>
+        <keyword>landforms</keyword>
+        <keyword>rivers</keyword>
+        <keyword>mountains</keyword>
+      </keywords>
+    </metadata>
+  </prolog>
+
+  <conbody>
+
+    <p>Spanning <ph>9,984,670 km<sup>2</sup></ph>, Canada occupies the northern
+    portion of the North American continent. Its 202,080 km of coastline — the
+    longest of any country — borders the Atlantic Ocean, Pacific Ocean, and
+    Arctic Ocean. To the south and northwest, Canada shares the world's longest
+    undefended border with the <b>United States of America</b>.</p>
+
+    <note type="tip">A helpful mnemonic for Canada's oceans: <b>A</b>tlantic
+    (east), <b>P</b>acific (west), and <b>A</b>rctic (north) —
+    <q>APA</q>.</note>
+
+    <!-- ==================== Physiographic Regions ==================== -->
+    <section id="physiographic-regions">
+      <title>Physiographic Regions</title>
+      <p>Canada is traditionally divided into six major physiographic regions,
+      each with distinct terrain, soils, and ecology:</p>
+
+      <!-- dl — definition list, ideal for term/description pairs -->
+      <dl>
+        <dlentry>
+          <dt>Canadian Shield</dt>
+          <dd>The largest physiographic region, covering approximately half of
+          Canada's total land area. It is characterized by ancient Precambrian
+          rock, thousands of lakes, and boreal forest. It stretches from the
+          Great Lakes northward to the Arctic.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Interior Plains (Prairies)</dt>
+          <dd>A vast flat or gently rolling region extending from Manitoba through
+          Saskatchewan and Alberta. The Prairies are Canada's agricultural
+          heartland, producing wheat, canola, and other grains.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Western Cordillera</dt>
+          <dd>A chain of mountain ranges along Canada's western edge, including the
+          Rocky Mountains, Coast Mountains, and Columbia Mountains. This region
+          contains Canada's highest peak, <b>Mount Logan</b> (5,959 m) in Yukon.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>St. Lawrence Lowlands</dt>
+          <dd>The smallest but most densely populated region, encompassing southern
+          Ontario and Quebec along the St. Lawrence River valley. This area is the
+          economic and cultural core of Canada.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Appalachian Region</dt>
+          <dd>The eastern highlands covering the Maritime provinces and parts of
+          Quebec, an extension of the ancient Appalachian mountain system.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Arctic Lands</dt>
+          <dd>The northernmost region, encompassing the
+          <term keyref="glossentry_tundra">tundra</term> of Nunavut, the Northwest
+          Territories, and the Arctic Archipelago. It is characterized by permafrost,
+          treeless plains, and extreme cold.</dd>
+        </dlentry>
+      </dl>
+    </section>
+
+    <!-- ==================== Major Bodies of Water ==================== -->
+    <section id="water-bodies">
+      <title>Major Bodies of Water</title>
+      <p>Water is central to Canada's identity. Canada contains approximately
+      <b>20% of the world's total freshwater supply</b>.</p>
+
+      <bodydiv id="great-lakes-info">
+        <p>The <b>Great Lakes</b> — shared with the United States — form the largest
+        group of freshwater lakes in the world by total area. The five lakes are:</p>
+        <!-- sl — simple list, for items that need no description -->
+        <sl>
+          <sli>Lake Superior (largest by surface area)</sli>
+          <sli>Lake Huron</sli>
+          <sli>Lake Erie</sli>
+          <sli>Lake Ontario</sli>
+          <sli>Lake Michigan (entirely within the United States)</sli>
+        </sl>
+      </bodydiv>
+
+      <p>Canada's longest river is the <b>Mackenzie River</b> at 4,241 km, flowing
+      northwest through the Northwest Territories to the Arctic Ocean. The
+      <b>St. Lawrence River</b> is the most commercially significant waterway,
+      connecting the Great Lakes to the Atlantic Ocean.</p>
+
+      <note type="caution" conref="conrefs.dita#conrefs/climate-caution"/>
+    </section>
+
+    <!-- ==================== Geographic Extremes ==================== -->
+    <section id="geographic-extremes">
+      <title>Geographic Extremes</title>
+      <simpletable relcolwidth="1* 2* 1*">
+        <sthead>
+          <stentry>Extreme</stentry>
+          <stentry>Location</stentry>
+          <stentry>Detail</stentry>
+        </sthead>
+        <strow>
+          <stentry>Highest Point</stentry>
+          <stentry>Mount Logan, Yukon</stentry>
+          <stentry>5,959 m</stentry>
+        </strow>
+        <strow>
+          <stentry>Lowest Point</stentry>
+          <stentry>Atlantic Ocean coast</stentry>
+          <stentry>0 m (sea level)</stentry>
+        </strow>
+        <strow>
+          <stentry>Northernmost Point</stentry>
+          <stentry>Cape Columbia, Ellesmere Island, Nunavut</stentry>
+          <stentry>83°6′ N</stentry>
+        </strow>
+        <strow>
+          <stentry>Southernmost Point</stentry>
+          <stentry>Middle Island, Ontario</stentry>
+          <stentry>41°41′ N</stentry>
+        </strow>
+        <strow>
+          <stentry>Longest River</stentry>
+          <stentry>Mackenzie River, NWT</stentry>
+          <stentry>4,241 km</stentry>
+        </strow>
+        <strow>
+          <stentry>Largest Lake (wholly Canadian)</stentry>
+          <stentry>Great Bear Lake, NWT</stentry>
+          <stentry>31,153 km<sup>2</sup></stentry>
+        </strow>
+      </simpletable>
+    </section>
+
+    <!-- ==================== A Poet's View ==================== -->
+    <!-- lines — preserves line breaks for poetry or formatted verse -->
+    <section id="poetic-view">
+      <title>A Poetic Perspective</title>
+      <p>Canadian poet <b>E.J. Pratt</b> captured the country's geographic grandeur
+      in verse. The following is an excerpt illustrating the enduring place of
+      landscape in Canadian cultural identity:</p>
+      <!-- lq — long quotation with attribution -->
+      <lq reftitle="E.J. Pratt, &quot;Towards the Last Spike&quot; (1952)">
+        <lines>From sea to sea the prairies rolled their gold,
+The mountains threw their challenge to the sky,
+And in the north the Arctic silences
+Kept their own counsel, cold and vast and high.</lines>
+      </lq>
+    </section>
+
+    <!-- ==================== Further Reading Cross-Reference ==================== -->
+    <section id="geography-further">
+      <title>Related Topics</title>
+      <p>For information on how geography influences Canada's weather patterns,
+      see <xref keyref="geography-topic" type="concept">Geography of Canada</xref>
+      and the companion topic
+      <xref href="climate.dita">Climate of Canada</xref>. For the political
+      divisions of the country, refer to
+      <xref href="provinces.dita">Provinces and Territories</xref>.</p>
+
+      <!-- Figure with placeholder image reference -->
+      <fig id="fig-canada-map">
+        <title>Political Map of Canada</title>
+        <desc>A map showing Canada's ten provinces and three territories with
+        their capital cities.</desc>
+        <image href="../images/canada_map.png" placement="break">
+          <alt>Political map of Canada showing provinces, territories, and
+          capital cities</alt>
+        </image>
+      </fig>
+    </section>
+
+  </conbody>
+
+</concept>

@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<!-- ============================================================
+     Economy of Canada — economy.dita
+     Demonstrates: reference topic type, refbody, properties
+     table (prophead/proprow/proptentry), section, refsyn,
+     table (CALS), codeblock, platform conditions, cite,
+     note (warning), and keyref in xref.
+     ============================================================ -->
+<reference id="canada-economy">
+  <title>Economy of Canada</title>
+  <shortdesc>Canada has a highly developed mixed-market economy, ranking among
+    the world's ten largest by GDP. Its economy is diversified across natural
+    resources, manufacturing, financial services, and technology.</shortdesc>
+
+  <prolog>
+    <author type="creator">DITA Example Authors</author>
+    <critdates>
+      <created date="2026-01-01"/>
+      <revised modified="2026-03-28"/>
+    </critdates>
+    <metadata>
+      <audience type="user" experiencelevel="general"/>
+      <category>Economy</category>
+      <keywords>
+        <keyword>economy</keyword>
+        <keyword>GDP</keyword>
+        <keyword>trade</keyword>
+        <keyword>industries</keyword>
+        <keyword>natural resources</keyword>
+      </keywords>
+    </metadata>
+  </prolog>
+
+  <refbody>
+
+    <!-- ==================== Economic Overview ==================== -->
+    <section id="economic-overview">
+      <title>Economic Overview</title>
+      <p>Canada's economy is the <b>ninth-largest in the world</b> by nominal GDP.
+      It is characterized by a highly skilled workforce, abundant natural resources,
+      sophisticated financial markets, and close integration with the United States —
+      Canada's largest trading partner, accounting for approximately
+      <b>75% of exports</b>.</p>
+      <p conref="conrefs.dita#conrefs/currency-info"/>
+      <note type="warning">Economic statistics in this topic reflect approximate
+      figures. For the most current data, consult
+      <xref keyref="statscan-website">Statistics Canada</xref>.</note>
+    </section>
+
+    <!-- ==================== Key Economic Indicators (Properties Table) ==================== -->
+    <!-- properties — reference-specific element for name/value/description data -->
+    <properties id="economic-indicators">
+      <prophead>
+        <proptypehd>Indicator</proptypehd>
+        <propvaluehd>Value (approx.)</propvaluehd>
+        <propdeschd>Notes</propdeschd>
+      </prophead>
+      <property>
+        <proptype>Nominal GDP</proptype>
+        <propvalue>CAD $2.9 trillion</propvalue>
+        <propdesc>Makes Canada the 9th largest economy globally</propdesc>
+      </property>
+      <property>
+        <proptype>GDP per Capita</proptype>
+        <propvalue>CAD $72,000</propvalue>
+        <propdesc>Among the highest in the world; reflects high living standards</propdesc>
+      </property>
+      <property>
+        <proptype>Inflation Rate</proptype>
+        <propvalue>~2.5% (2025)</propvalue>
+        <propdesc>Managed by Bank of Canada targeting 2% midpoint</propdesc>
+      </property>
+      <property>
+        <proptype>Unemployment Rate</proptype>
+        <propvalue>~5.8% (2025)</propvalue>
+        <propdesc>Historically low; varies by province and sector</propdesc>
+      </property>
+      <property>
+        <proptype>Top Trading Partner</proptype>
+        <propvalue>United States</propvalue>
+        <propdesc>~75% of Canadian exports go to the US; governed by CUSMA</propdesc>
+      </property>
+      <property>
+        <proptype>Central Bank</proptype>
+        <propvalue>Bank of Canada</propvalue>
+        <propdesc>Independent crown corporation; sets overnight interest rate</propdesc>
+      </property>
+      <property>
+        <proptype>Stock Exchange</proptype>
+        <propvalue>Toronto Stock Exchange (TSX)</propvalue>
+        <propdesc>One of the world's largest exchanges by market capitalization</propdesc>
+      </property>
+      <property>
+        <proptype>Free Trade Agreements</proptype>
+        <propvalue>50+ countries</propvalue>
+        <propdesc>Including CUSMA, CPTPP, CETA, and bilateral agreements</propdesc>
+      </property>
+    </properties>
+
+    <!-- ==================== Major Industries ==================== -->
+    <section id="major-industries">
+      <title>Major Industries</title>
+      <table id="table-industries">
+        <title>Canada's Key Economic Sectors</title>
+        <tgroup cols="3">
+          <colspec colname="sector"      colwidth="1.5*" colnum="1"/>
+          <colspec colname="contribution" colwidth="1*"  colnum="2"/>
+          <colspec colname="examples"    colwidth="2*"   colnum="3"/>
+          <thead>
+            <row>
+              <entry><b>Sector</b></entry>
+              <entry><b>% of GDP (approx.)</b></entry>
+              <entry><b>Key Examples</b></entry>
+            </row>
+          </thead>
+          <tbody>
+            <row>
+              <entry>Real Estate and Finance</entry>
+              <entry>~20%</entry>
+              <entry>RBC, TD Bank, Brookfield Asset Management</entry>
+            </row>
+            <row>
+              <entry>Manufacturing</entry>
+              <entry>~10%</entry>
+              <entry>Auto sector (Ontario), aerospace (Quebec), food processing</entry>
+            </row>
+            <row>
+              <entry>Natural Resources and Energy</entry>
+              <entry>~8%</entry>
+              <entry>Oil sands (Alberta), forestry (BC), potash (Saskatchewan)</entry>
+            </row>
+            <row>
+              <entry>Retail and Wholesale Trade</entry>
+              <entry>~12%</entry>
+              <entry>Loblaws, Canadian Tire, Hudson's Bay Company</entry>
+            </row>
+            <row>
+              <entry>Technology and Innovation</entry>
+              <entry>~7%</entry>
+              <entry>Shopify, OpenText, CGI; "Silicon Valley North" in Waterloo</entry>
+            </row>
+            <row>
+              <entry>Agriculture and Food</entry>
+              <entry>~2%</entry>
+              <entry>Wheat, canola, beef, pork; 4th largest agricultural exporter</entry>
+            </row>
+            <row>
+              <entry>Tourism</entry>
+              <entry>~2%</entry>
+              <entry>National parks, ski resorts, cultural tourism, ecotourism</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+
+    <!-- ==================== Trade Agreements (refsyn) ==================== -->
+    <!-- refsyn — reference syntax description; used here for structured list -->
+    <refsyn id="trade-syntax">
+      <title>Major Trade Agreements</title>
+      <p>Canada participates in the following major trade frameworks:</p>
+      <dl>
+        <dlentry>
+          <dt><b>CUSMA</b> (Canada–United States–Mexico Agreement)</dt>
+          <dd>Successor to NAFTA; governs the trilateral North American free
+          trade zone. In force since July 1, 2020.</dd>
+        </dlentry>
+        <dlentry>
+          <dt><b>CPTPP</b> (Comprehensive and Progressive Agreement for
+          Trans-Pacific Partnership)</dt>
+          <dd>Covers 11 Pacific Rim nations representing ~13% of global GDP.
+          In force for Canada since December 30, 2018.</dd>
+        </dlentry>
+        <dlentry>
+          <dt><b>CETA</b> (Comprehensive Economic and Trade Agreement with EU)</dt>
+          <dd>Provisionally in force since September 21, 2017. Covers trade in
+          goods, services, and investment with all 27 EU member states.</dd>
+        </dlentry>
+      </dl>
+    </refsyn>
+
+    <!-- ==================== Sample Economic Data (codeblock) ==================== -->
+    <!-- codeblock — demonstrates software/technical domain element in a non-software topic -->
+    <section id="sample-data" platform="web">
+      <title>Sample GDP Data (Statistics Canada Format)</title>
+      <p>The following is a sample of how Statistics Canada presents GDP data
+      using their CANSIM table format (<tt>Table 36-10-0104-01</tt>):</p>
+      <codeblock xml:space="preserve">REF_DATE,GEO,NAICS,VALUE
+2025-Q3,Canada,All industries,2894.7
+2025-Q3,Ontario,All industries,1024.3
+2025-Q3,Quebec,All industries,512.6
+2025-Q3,Alberta,All industries,418.9
+2025-Q3,British Columbia,All industries,347.2</codeblock>
+      <note type="tip" platform="web">Download the full dataset from
+      <xref keyref="statscan-website">Statistics Canada</xref> in CSV, JSON,
+      or SDMX format.</note>
+    </section>
+
+  </refbody>
+
+  <related-links>
+    <link keyref="statscan-website"/>
+    <link keyref="canada-gov-website"/>
+    <link href="provinces.dita">
+      <linktext>Provinces and Territories — Regional Economies</linktext>
+    </link>
+  </related-links>
+
+</reference>

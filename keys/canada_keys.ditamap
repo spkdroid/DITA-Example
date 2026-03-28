@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<!-- ============================================================
+     Key Definitions Map for Canada Publication
+     Demonstrates: text-only keys, topic-reference keys,
+     external-link keys, and variable replacement via keyref.
+     ============================================================ -->
+<map id="canada-keys">
+
+  <!-- ==================== Text Variable Keys ==================== -->
+  <!-- These keys supply reusable inline text via keyref -->
+  <keydef keys="canada-name">
+    <topicmeta><linktext>Canada</linktext></topicmeta>
+  </keydef>
+
+  <keydef keys="capital-city">
+    <topicmeta><linktext>Ottawa</linktext></topicmeta>
+  </keydef>
+
+  <keydef keys="official-languages">
+    <topicmeta><linktext>English and French</linktext></topicmeta>
+  </keydef>
+
+  <keydef keys="population">
+    <topicmeta><linktext>approximately 40 million</linktext></topicmeta>
+  </keydef>
+
+  <keydef keys="currency">
+    <topicmeta><linktext>Canadian Dollar (CAD)</linktext></topicmeta>
+  </keydef>
+
+  <keydef keys="land-area">
+    <topicmeta><linktext>9,984,670 km²</linktext></topicmeta>
+  </keydef>
+
+  <keydef keys="province-count">
+    <topicmeta><linktext>ten provinces and three territories</linktext></topicmeta>
+  </keydef>
+
+  <!-- ==================== Glossary Term Keys ==================== -->
+  <!-- Keys resolving to glossentry topics; used by abbreviated-form and term/@keyref -->
+  <keydef keys="glossentry_confederation"
+          href="../topics/glossary/glossentry_confederation.dita"
+          format="dita"/>
+
+  <keydef keys="glossentry_bilingualism"
+          href="../topics/glossary/glossentry_bilingualism.dita"
+          format="dita"/>
+
+  <keydef keys="glossentry_parliament"
+          href="../topics/glossary/glossentry_parliament.dita"
+          format="dita"/>
+
+  <keydef keys="glossentry_tundra"
+          href="../topics/glossary/glossentry_tundra.dita"
+          format="dita"/>
+
+  <keydef keys="glossentry_multiculturalism"
+          href="../topics/glossary/glossentry_multiculturalism.dita"
+          format="dita"/>
+
+  <!-- ==================== Topic Reference Keys ==================== -->
+  <!-- Allows topics to xref other topics by key, not by file path -->
+  <keydef keys="overview-topic"
+          href="../topics/overview.dita"
+          format="dita"/>
+
+  <keydef keys="geography-topic"
+          href="../topics/geography.dita"
+          format="dita"/>
+
+  <keydef keys="government-topic"
+          href="../topics/government.dita"
+          format="dita"/>
+
+  <keydef keys="provinces-topic"
+          href="../topics/provinces.dita"
+          format="dita"/>
+
+  <keydef keys="citizenship-task"
+          href="../topics/apply_citizenship.dita"
+          format="dita"/>
+
+  <keydef keys="economy-topic"
+          href="../topics/economy.dita"
+          format="dita"/>
+
+  <!-- ==================== External Resource Keys ==================== -->
+  <!-- Scope "external" + format "html" for hyperlinks outside the publication -->
+  <keydef keys="canada-gov-website"
+          href="https://www.canada.ca"
+          format="html"
+          scope="external">
+    <topicmeta>
+      <linktext>Government of Canada Official Website</linktext>
+      <shortdesc>The official portal for all Government of Canada services.</shortdesc>
+    </topicmeta>
+  </keydef>
+
+  <keydef keys="ircc-website"
+          href="https://www.canada.ca/en/immigration-refugees-citizenship.html"
+          format="html"
+          scope="external">
+    <topicmeta>
+      <linktext>Immigration, Refugees and Citizenship Canada</linktext>
+    </topicmeta>
+  </keydef>
+
+  <keydef keys="statscan-website"
+          href="https://www.statcan.gc.ca"
+          format="html"
+          scope="external">
+    <topicmeta>
+      <linktext>Statistics Canada</linktext>
+    </topicmeta>
+  </keydef>
+
+</map>
